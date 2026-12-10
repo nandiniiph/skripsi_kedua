@@ -1,0 +1,14 @@
+EXP-23: ABLATION VALIDATION
+=================================================================
+Total records: 2400
+Evaluated records: 2124
+No positive label: 276
+RRF reconstruction checks: 600
+RRF reconstruction mismatch: 0
+Baseline checks: 9000
+Baseline mismatch: 0
+Recall invariance checks: 24600
+Recall invariance mismatch: 0
+Duplicate records: 0
+
+STATUS: PASSED

@@ -1,0 +1,337 @@
+===== EXP-16: UJI STATISTIK RETRIEVAL =====
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@1
+Perbandingan: BM25 vs E5
+N: 266
+Selisih rata-rata: 0.239288
+p-value: 2.3387568e-13
+p-value Holm: 4.6775136e-13
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@1
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.305941
+p-value: 9.06919e-17
+p-value Holm: 2.720757e-16
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@1
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.066653
+p-value: 0.0061221533
+p-value Holm: 0.0061221533
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@3
+Perbandingan: BM25 vs E5
+N: 266
+Selisih rata-rata: 0.249585
+p-value: 2.5721798e-15
+p-value Holm: 5.1443596e-15
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@3
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.265995
+p-value: 1.6137972e-17
+p-value Holm: 4.8413915e-17
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@3
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.01641
+p-value: 0.40874652
+p-value Holm: 0.40874652
+Keputusan: TIDAK SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@5
+Perbandingan: BM25 vs E5
+N: 266
+Selisih rata-rata: 0.243204
+p-value: 2.7331947e-15
+p-value Holm: 5.4663894e-15
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@5
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.244734
+p-value: 2.0715517e-16
+p-value Holm: 6.2146552e-16
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: recall@5
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.00153
+p-value: 0.66410945
+p-value Holm: 0.66410945
+Keputusan: TIDAK SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: precision@3
+Perbandingan: BM25 vs E5
+N: 266
+Selisih rata-rata: 0.098997
+p-value: 3.1283513e-13
+p-value Holm: 6.2567026e-13
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: precision@3
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.121554
+p-value: 2.8742201e-20
+p-value Holm: 8.6226602e-20
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: precision@3
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.022556
+p-value: 0.010061599
+p-value Holm: 0.010061599
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: mrr@50
+Perbandingan: BM25 vs E5
+N: 266
+Selisih rata-rata: 0.261123
+p-value: 3.0063418e-19
+p-value Holm: 6.0126836e-19
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: mrr@50
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.314386
+p-value: 8.5032003e-24
+p-value Holm: 2.5509601e-23
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: mrr@50
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 266
+Selisih rata-rata: 0.053263
+p-value: 0.0027189435
+p-value Holm: 0.0027189435
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@1
+Perbandingan: BM25 vs E5
+N: 265
+Selisih rata-rata: 0.197432
+p-value: 4.7247436e-11
+p-value Holm: 9.4494872e-11
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@1
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.256423
+p-value: 1.933061e-15
+p-value Holm: 5.799183e-15
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@1
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.058991
+p-value: 0.013125155
+p-value Holm: 0.013125155
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@3
+Perbandingan: BM25 vs E5
+N: 265
+Selisih rata-rata: 0.239467
+p-value: 3.0620558e-14
+p-value Holm: 6.1241115e-14
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@3
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.264295
+p-value: 1.6310464e-17
+p-value Holm: 4.8931392e-17
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@3
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.024828
+p-value: 0.17916149
+p-value Holm: 0.17916149
+Keputusan: TIDAK SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@5
+Perbandingan: BM25 vs E5
+N: 265
+Selisih rata-rata: 0.24286
+p-value: 8.1818046e-15
+p-value Holm: 1.6363609e-14
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@5
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.223561
+p-value: 2.8914649e-15
+p-value Holm: 8.6743948e-15
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: recall@5
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: -0.019299
+p-value: 0.32602048
+p-value Holm: 0.32602048
+Keputusan: TIDAK SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: precision@3
+Perbandingan: BM25 vs E5
+N: 265
+Selisih rata-rata: 0.106918
+p-value: 2.1053256e-14
+p-value Holm: 4.2106512e-14
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: precision@3
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.124528
+p-value: 5.1790313e-19
+p-value Holm: 1.5537094e-18
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: precision@3
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.01761
+p-value: 0.039116237
+p-value Holm: 0.039116237
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: mrr@50
+Perbandingan: BM25 vs E5
+N: 265
+Selisih rata-rata: 0.256812
+p-value: 1.519376e-20
+p-value Holm: 3.0387519e-20
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: mrr@50
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.299843
+p-value: 6.1267367e-26
+p-value Holm: 1.838021e-25
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: mrr@50
+Perbandingan: E5 vs HYBRID_RRF_BGE
+N: 265
+Selisih rata-rata: 0.043031
+p-value: 0.023430309
+p-value Holm: 0.023430309
+Keputusan: SIGNIFIKAN
+
+===== RINGKASAN =====
+language      metric model_a        model_b  p_value_holm         decision
+      en    recall@1    BM25             E5  4.677514e-13       SIGNIFIKAN
+      en    recall@1    BM25 HYBRID_RRF_BGE  2.720757e-16       SIGNIFIKAN
+      en    recall@1      E5 HYBRID_RRF_BGE  6.122153e-03       SIGNIFIKAN
+      en    recall@3    BM25             E5  5.144360e-15       SIGNIFIKAN
+      en    recall@3    BM25 HYBRID_RRF_BGE  4.841391e-17       SIGNIFIKAN
+      en    recall@3      E5 HYBRID_RRF_BGE  4.087465e-01 TIDAK SIGNIFIKAN
+      en    recall@5    BM25             E5  5.466389e-15       SIGNIFIKAN
+      en    recall@5    BM25 HYBRID_RRF_BGE  6.214655e-16       SIGNIFIKAN
+      en    recall@5      E5 HYBRID_RRF_BGE  6.641094e-01 TIDAK SIGNIFIKAN
+      en precision@3    BM25             E5  6.256703e-13       SIGNIFIKAN
+      en precision@3    BM25 HYBRID_RRF_BGE  8.622660e-20       SIGNIFIKAN
+      en precision@3      E5 HYBRID_RRF_BGE  1.006160e-02       SIGNIFIKAN
+      en      mrr@50    BM25             E5  6.012684e-19       SIGNIFIKAN
+      en      mrr@50    BM25 HYBRID_RRF_BGE  2.550960e-23       SIGNIFIKAN
+      en      mrr@50      E5 HYBRID_RRF_BGE  2.718944e-03       SIGNIFIKAN
+      id    recall@1    BM25             E5  9.449487e-11       SIGNIFIKAN
+      id    recall@1    BM25 HYBRID_RRF_BGE  5.799183e-15       SIGNIFIKAN
+      id    recall@1      E5 HYBRID_RRF_BGE  1.312515e-02       SIGNIFIKAN
+      id    recall@3    BM25             E5  6.124112e-14       SIGNIFIKAN
+      id    recall@3    BM25 HYBRID_RRF_BGE  4.893139e-17       SIGNIFIKAN
+      id    recall@3      E5 HYBRID_RRF_BGE  1.791615e-01 TIDAK SIGNIFIKAN
+      id    recall@5    BM25             E5  1.636361e-14       SIGNIFIKAN
+      id    recall@5    BM25 HYBRID_RRF_BGE  8.674395e-15       SIGNIFIKAN
+      id    recall@5      E5 HYBRID_RRF_BGE  3.260205e-01 TIDAK SIGNIFIKAN
+      id precision@3    BM25             E5  4.210651e-14       SIGNIFIKAN
+      id precision@3    BM25 HYBRID_RRF_BGE  1.553709e-18       SIGNIFIKAN
+      id precision@3      E5 HYBRID_RRF_BGE  3.911624e-02       SIGNIFIKAN
+      id      mrr@50    BM25             E5  3.038752e-20       SIGNIFIKAN
+      id      mrr@50    BM25 HYBRID_RRF_BGE  1.838021e-25       SIGNIFIKAN
+      id      mrr@50      E5 HYBRID_RRF_BGE  2.343031e-02       SIGNIFIKAN
+
+Output: /home/nandini/skripsi_kedua/outputs/evaluation/exp16_retrieval_statistics.csv
+STATUS: SELESAI

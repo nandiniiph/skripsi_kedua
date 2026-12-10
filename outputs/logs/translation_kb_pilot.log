@@ -1,0 +1,19 @@
+===== PENERJEMAHAN NLLB =====
+Target KB: 31041
+Checkpoint tersedia: 0
+GPU: NVIDIA GeForce RTX 2060
+1 baru | 1/31041 | MEDQ000001_C0001_EN | COMPLETED
+2 baru | 2/31041 | MEDQ000001_C0002_EN | COMPLETED
+3 baru | 3/31041 | MEDQ000001_C0003_EN | COMPLETED
+4 baru | 4/31041 | MEDQ000002_C0001_EN | COMPLETED
+5 baru | 5/31041 | MEDQ000002_C0002_EN | COMPLETED
+6 baru | 6/31041 | MEDQ000003_C0001_EN | COMPLETED
+7 baru | 7/31041 | MEDQ000003_C0002_EN | COMPLETED
+8 baru | 8/31041 | MEDQ000004_C0001_EN | COMPLETED
+9 baru | 9/31041 | MEDQ000004_C0002_EN | COMPLETED
+10 baru | 10/31041 | MEDQ000004_C0003_EN | COMPLETED
+
+===== SELESAI =====
+Diproses pada run ini: 10
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/kb_translation_checkpoint.jsonl
+Catatan: status bukan bukti akurasi medis.

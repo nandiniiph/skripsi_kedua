@@ -1,0 +1,41 @@
+===== EXP-17: RAG GENERATION QWEN =====
+Model: Qwen/Qwen2.5-1.5B-Instruct
+GPU: NVIDIA GeForce RTX 2060
+
+===== DATA =====
+Total seluruh job: 1800
+Target run: 18
+Checkpoint tersedia: 0
+Checkpoint: /home/nandini/skripsi_kedua/outputs/generation/exp17_qwen_generation_checkpoint.jsonl
+Belum diproses: 18
+
+Memuat Qwen...
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+1/18 QA0001:en:BM25 COMPLETED tokens=72
+2/18 QA0001:en:E5 COMPLETED tokens=64
+3/18 QA0001:en:HYBRID_RRF_BGE COMPLETED tokens=64
+4/18 QA0001:id:BM25 COMPLETED tokens=123
+5/18 QA0001:id:E5 COMPLETED tokens=112
+6/18 QA0001:id:HYBRID_RRF_BGE COMPLETED tokens=112
+7/18 QA0002:en:BM25 COMPLETED tokens=101
+8/18 QA0002:en:E5 COMPLETED tokens=100
+9/18 QA0002:en:HYBRID_RRF_BGE COMPLETED tokens=109
+10/18 QA0002:id:BM25 COMPLETED tokens=156
+11/18 QA0002:id:E5 COMPLETED tokens=131
+12/18 QA0002:id:HYBRID_RRF_BGE COMPLETED tokens=131
+13/18 QA0003:en:BM25 COMPLETED tokens=64
+14/18 QA0003:en:E5 COMPLETED tokens=22
+15/18 QA0003:en:HYBRID_RRF_BGE COMPLETED tokens=21
+16/18 QA0003:id:BM25 COMPLETED tokens=50
+17/18 QA0003:id:E5 COMPLETED tokens=31
+18/18 QA0003:id:HYBRID_RRF_BGE COMPLETED tokens=13
+
+===== HASIL GENERASI =====
+Target: 18
+Tersimpan: 18
+Status: {'COMPLETED': 18}
+Flags: {}
+Checkpoint: /home/nandini/skripsi_kedua/outputs/generation/exp17_qwen_generation_checkpoint.jsonl
+
+STATUS KELENGKAPAN: LULUS
+Catatan: status COMPLETED bukan bukti ketepatan medis jawaban.

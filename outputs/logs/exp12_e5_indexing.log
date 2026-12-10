@@ -1,0 +1,109 @@
+===== EXP-12: MULTILINGUAL-E5 + FAISS =====
+Model: intfloat/multilingual-e5-base
+Device: cuda
+Batch size: 8
+Max length: 512
+
+Memuat dataset...
+KB EN: 31041
+KB ID: 31041
+
+Memuat tokenizer...
+Memuat model E5...
+
+===== INDEXING E5 EN =====
+en: 1000/31041
+en: 2000/31041
+en: 3000/31041
+en: 4000/31041
+en: 5000/31041
+en: 6000/31041
+en: 7000/31041
+en: 8000/31041
+en: 9000/31041
+en: 10000/31041
+en: 11000/31041
+en: 12000/31041
+en: 13000/31041
+en: 14000/31041
+en: 15000/31041
+en: 16000/31041
+en: 17000/31041
+en: 18000/31041
+en: 19000/31041
+en: 20000/31041
+en: 21000/31041
+en: 22000/31041
+en: 23000/31041
+en: 24000/31041
+en: 25000/31041
+en: 26000/31041
+en: 27000/31041
+en: 28000/31041
+en: 29000/31041
+en: 30000/31041
+en: 31000/31041
+en: 31041/31041
+
+===== HASIL INDEX =====
+Bahasa: EN
+Jumlah vektor: 31041
+Dimensi: 768
+Metode: IndexFlatIP
+Waktu: 1.56 menit
+Indeks: /home/nandini/skripsi_kedua/indexes/e5_en.faiss
+Metadata: /home/nandini/skripsi_kedua/indexes/e5_en_metadata.json
+Peak VRAM: 0.567 GiB
+STATUS: BERHASIL
+
+===== INDEXING E5 ID =====
+id: 1000/31041
+id: 2000/31041
+id: 3000/31041
+id: 4000/31041
+id: 5000/31041
+id: 6000/31041
+id: 7000/31041
+id: 8000/31041
+id: 9000/31041
+id: 10000/31041
+id: 11000/31041
+id: 12000/31041
+id: 13000/31041
+id: 14000/31041
+id: 15000/31041
+id: 16000/31041
+id: 17000/31041
+id: 18000/31041
+id: 19000/31041
+id: 20000/31041
+id: 21000/31041
+id: 22000/31041
+id: 23000/31041
+id: 24000/31041
+id: 25000/31041
+id: 26000/31041
+id: 27000/31041
+id: 28000/31041
+id: 29000/31041
+id: 30000/31041
+id: 31000/31041
+id: 31041/31041
+
+===== HASIL INDEX =====
+Bahasa: ID
+Jumlah vektor: 31041
+Dimensi: 768
+Metode: IndexFlatIP
+Waktu: 1.45 menit
+Indeks: /home/nandini/skripsi_kedua/indexes/e5_id.faiss
+Metadata: /home/nandini/skripsi_kedua/indexes/e5_id_metadata.json
+Peak VRAM: 0.584 GiB
+STATUS: BERHASIL
+
+===== RINGKASAN EXP-12 =====
+E5 EN: 31041
+E5 ID: 31041
+Dimensi: 768
+FAISS: IndexFlatIP
+STATUS: SELESAI

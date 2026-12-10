@@ -1,0 +1,23 @@
+{
+  "experiment": "EXP-04",
+  "model": "facebook/nllb-200-distilled-600M",
+  "seed": 42,
+  "target": 30,
+  "completed_records": 30,
+  "groups": {
+    "SHORT": 10,
+    "MEDIUM": 10,
+    "LONG": 10
+  },
+  "status": {
+    "COMPLETED": 27,
+    "NEEDS_REVIEW": 3
+  },
+  "flags": {
+    "NUMBER_MISMATCH": 3
+  },
+  "max_new_tokens": 512,
+  "num_beams": 4,
+  "do_sample": false,
+  "sample_ids_unique": true
+}

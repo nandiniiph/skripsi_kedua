@@ -1,0 +1,70 @@
+===== EXP-15: EVALUASI RETRIEVAL =====
+Device: cuda
+
+===== RETRIEVAL EN =====
+Retrieval: 50/300
+Retrieval: 100/300
+Retrieval: 150/300
+Retrieval: 200/300
+Retrieval: 250/300
+Retrieval: 300/300
+Memuat BGE selesai.
+Evaluasi: 50/300
+Evaluasi: 100/300
+Evaluasi: 150/300
+Evaluasi: 200/300
+Evaluasi: 250/300
+Evaluasi: 300/300
+
+===== RETRIEVAL ID =====
+Retrieval: 50/300
+Retrieval: 100/300
+Retrieval: 150/300
+Retrieval: 200/300
+Retrieval: 250/300
+Retrieval: 300/300
+Memuat BGE selesai.
+Evaluasi: 50/300
+Evaluasi: 100/300
+Evaluasi: 150/300
+Evaluasi: 200/300
+Evaluasi: 250/300
+Evaluasi: 300/300
+
+===== RINGKASAN HASIL =====
+                         recall@1  recall@3  recall@5  precision@3  mrr@50
+language scenario                                                         
+en       BM25              0.2020    0.3819    0.4610       0.1817  0.4201
+         E5                0.4413    0.6314    0.7042       0.2807  0.6812
+         HYBRID_RRF_BGE    0.5079    0.6479    0.7057       0.3033  0.7345
+id       BM25              0.1825    0.3253    0.3903       0.1509  0.3665
+         E5                0.3800    0.5647    0.6332       0.2579  0.6234
+         HYBRID_RRF_BGE    0.4390    0.5896    0.6139       0.2755  0.6664
+
+===== CAKUPAN EVALUASI =====
+language  scenario        evaluation_status
+en        BM25            EVALUATED            266
+                          NO_POSITIVE_LABEL     34
+          E5              EVALUATED            266
+                          NO_POSITIVE_LABEL     34
+          HYBRID_RRF_BGE  EVALUATED            266
+                          NO_POSITIVE_LABEL     34
+id        BM25            EVALUATED            265
+                          NO_POSITIVE_LABEL     35
+          E5              EVALUATED            265
+                          NO_POSITIVE_LABEL     35
+          HYBRID_RRF_BGE  EVALUATED            265
+                          NO_POSITIVE_LABEL     35
+dtype: int64
+
+===== VALIDASI =====
+Total record: 1800
+Job unik: 1800
+Skor kosong pada data valid: {'recall@1': 0, 'recall@3': 0, 'recall@5': 0, 'precision@3': 0, 'mrr@50': 0}
+
+===== FILE OUTPUT =====
+Ranking: /home/nandini/skripsi_kedua/outputs/retrieval/retrieval_rankings_exp15.jsonl
+Metrik: /home/nandini/skripsi_kedua/outputs/retrieval/retrieval_metrics_exp15.csv
+Ringkasan: /home/nandini/skripsi_kedua/outputs/retrieval/retrieval_summary_exp15.csv
+
+STATUS: SELESAI

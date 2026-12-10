@@ -1,0 +1,27 @@
+{
+  "input_file": "/home/nandini/skripsi_kedua/data/raw/medquad.csv",
+  "input_sha256": "f9fe9e60ea69dbbd5a6987e63d041e54e2048d09e317df830b6ba3387e706d53",
+  "total_raw": 16412,
+  "total_clean": 16359,
+  "total_removed": 53,
+  "removed_by_reason": {
+    "EMPTY_ANSWER": 5,
+    "DUPLICATE_QA": 48
+  },
+  "source_distribution": {
+    "NIHSeniorHealth": 769,
+    "CancerGov": 729,
+    "MPlusHealthTopics": 981,
+    "GARD": 5389,
+    "CDC": 270,
+    "NHLBI": 559,
+    "NINDS": 1088,
+    "GHR": 5430,
+    "NIDDK": 1144
+  },
+  "normalization": "collapse_whitespace",
+  "deduplication_key": [
+    "question_en",
+    "answer_en"
+  ]
+}

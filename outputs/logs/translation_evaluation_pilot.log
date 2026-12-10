@@ -1,0 +1,21 @@
+===== PENERJEMAHAN EVALUASI =====
+Total job: 600
+Checkpoint tersedia: 0
+GPU: NVIDIA GeForce RTX 2060
+
+Memuat NLLB...
+1 baru | 1/600 | Q:QA0001 | COMPLETED
+2 baru | 2/600 | REF:QA0001 | COMPLETED
+3 baru | 3/600 | Q:QA0002 | COMPLETED
+4 baru | 4/600 | REF:QA0002 | COMPLETED
+5 baru | 5/600 | Q:QA0003 | COMPLETED
+6 baru | 6/600 | REF:QA0003 | COMPLETED
+7 baru | 7/600 | Q:QA0004 | COMPLETED
+8 baru | 8/600 | REF:QA0004 | COMPLETED
+9 baru | 9/600 | Q:QA0005 | COMPLETED
+10 baru | 10/600 | REF:QA0005 | COMPLETED
+
+===== SELESAI =====
+Diproses pada run ini: 10
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/evaluation_translation_checkpoint.jsonl
+Catatan: COMPLETED bukan bukti akurasi medis.

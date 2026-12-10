@@ -1,0 +1,13 @@
+{
+  "model": "intfloat/multilingual-e5-base",
+  "chunk_size": 256,
+  "overlap": 64,
+  "content_tokens_target": 248,
+  "documents": 16359,
+  "chunks": 31042,
+  "multi_chunk_documents": 6958,
+  "min_tokens": 6,
+  "max_tokens": 253,
+  "avg_tokens": 193.09,
+  "input_sha256": "bc41853967e9be8b5328957f118bebf7a5e58e72276e0a353e6ece7a2e844f56"
+}

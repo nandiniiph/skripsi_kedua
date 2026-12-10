@@ -1,0 +1,22 @@
+===== EXP-11: BM25 BILINGUAL =====
+
+===== INDEXING BM25 EN =====
+Jumlah dokumen: 31041
+Jumlah token: 3901097
+Membangun BM25...
+Indeks: /home/nandini/skripsi_kedua/indexes/bm25_en.pkl
+Metadata: /home/nandini/skripsi_kedua/indexes/bm25_en_metadata.json
+STATUS: BERHASIL
+
+===== INDEXING BM25 ID =====
+Jumlah dokumen: 31041
+Jumlah token: 3266647
+Membangun BM25...
+Indeks: /home/nandini/skripsi_kedua/indexes/bm25_id.pkl
+Metadata: /home/nandini/skripsi_kedua/indexes/bm25_id_metadata.json
+STATUS: BERHASIL
+
+===== RINGKASAN =====
+BM25 EN: 31041
+BM25 ID: 31041
+STATUS: SELESAI

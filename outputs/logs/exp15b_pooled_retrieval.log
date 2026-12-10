@@ -1,0 +1,68 @@
+===== EXP-15B: POOLED RETRIEVAL =====
+Device: cuda
+
+===== RETRIEVAL EN =====
+Retrieval: 25/300
+Retrieval: 50/300
+Retrieval: 75/300
+Retrieval: 100/300
+Retrieval: 125/300
+Retrieval: 150/300
+Retrieval: 175/300
+Retrieval: 200/300
+Retrieval: 225/300
+Retrieval: 250/300
+Retrieval: 275/300
+Retrieval: 300/300
+Reranking: 25/300
+Reranking: 50/300
+Reranking: 75/300
+Reranking: 100/300
+Reranking: 125/300
+Reranking: 150/300
+Reranking: 175/300
+Reranking: 200/300
+Reranking: 225/300
+Reranking: 250/300
+Reranking: 275/300
+Reranking: 300/300
+
+===== RETRIEVAL ID =====
+Retrieval: 25/300
+Retrieval: 50/300
+Retrieval: 75/300
+Retrieval: 100/300
+Retrieval: 125/300
+Retrieval: 150/300
+Retrieval: 175/300
+Retrieval: 200/300
+Retrieval: 225/300
+Retrieval: 250/300
+Retrieval: 275/300
+Retrieval: 300/300
+Reranking: 25/300
+Reranking: 50/300
+Reranking: 75/300
+Reranking: 100/300
+Reranking: 125/300
+Reranking: 150/300
+Reranking: 175/300
+Reranking: 200/300
+Reranking: 225/300
+Reranking: 250/300
+Reranking: 275/300
+Reranking: 300/300
+
+===== HASIL EXP-15B =====
+Total QA: 300
+Pertanyaan bilingual: 600
+Kandidat unik Top-50: 50640
+Kandidat unik pool Top-5: 5265
+Kandidat baru perlu anotasi: 4626
+Waktu (menit): 2.01
+
+Output kandidat: /home/nandini/skripsi_kedua/data/bilingual/retrieval_pool_candidates.csv
+Output antrean: /home/nandini/skripsi_kedua/data/bilingual/retrieval_pool_review_queue.csv
+Laporan: /home/nandini/skripsi_kedua/outputs/evaluation/exp15b_pooling_report.json
+
+STATUS: SELESAI

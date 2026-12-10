@@ -1,0 +1,17 @@
+===== UJI NLLB =====
+Model: facebook/nllb-200-distilled-600M
+GPU: NVIDIA GeForce RTX 2060
+
+Memuat tokenizer...
+Memuat model...
+
+Menerjemahkan...
+
+===== HASIL TERJEMAHAN =====
+Inggris: Glaucoma is a group of eye diseases that can damage the optic nerve and cause vision loss.
+Indonesia: DrDeramus adalah sekelompok penyakit mata yang dapat merusak saraf optik dan menyebabkan kehilangan penglihatan.
+
+===== INFORMASI GPU =====
+Peak VRAM: 1.18 GiB
+
+STATUS: INFERENSI SELESAI

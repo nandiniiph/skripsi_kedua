@@ -1,0 +1,310 @@
+===== EXP-20E: AUDIT KASUS =====
+
+===========================================================================
+PAIR ID: QA0224
+BAHASA: EN
+
+PERTANYAAN:
+Is isodicentric chromosome 15 syndrome inherited ?
+
+REFERENSI:
+Isodicentric chromosome 15 syndrome is usually not inherited. The chromosomal change that causes the disorder typically occurs as a random event during the formation of reproductive cells (eggs or sperm) in a parent of the affected individual. Most affected individuals have no history of the disorder in their family.
+
+---------------------------------------------------------------------------
+METODE: E5
+STATUS: COMPLETED
+ROUGE-L: 0.2759
+BERTScore: 0.7784
+
+JAWABAN:
+No, isodicentric chromosome 15 syndrome is usually not inherited.
+
+EVIDENCE:
+
+Evidence 1:
+Isodicentric chromosome 15 syndrome is a chromosome abnormality that affects many different parts of the body. As the name suggests, people with this condition have an extra chromosome (called an isodicentric chromosome 15) which is made of two pieces of chromosome 15 that are stuck together end-to-end. Although the severity of the condition and the associated features vary from person to person, common signs and symptoms include poor muscle tone in newborns; developmental delay; mild to severe intellectual disability; delayed or absent speech; behavioral abnormalities; and seizures. Most cases of isodicentric chromosome 15 syndrome occur sporadically in people with no family history of the condition. Treatment is based on the signs and symptoms present in each person.
+
+Evidence 2:
+Isodicentric chromosome 15 syndrome is usually not inherited. The chromosomal change that causes the disorder typically occurs as a random event during the formation of reproductive cells (eggs or sperm) in a parent of the affected individual. Most affected individuals have no history of the disorder in their family.
+
+Evidence 3:
+Isodicentric chromosome 15 syndrome results from the presence of an abnormal extra chromosome, called an isodicentric chromosome 15, in each cell. An isodicentric chromosome contains mirror-image segments of genetic material and has two constriction points (centromeres), rather than one centromere as in normal chromosomes. In isodicentric chromosome 15 syndrome, the isodicentric chromosome is made up of two extra copies of a segment of genetic material from chromosome 15, attached end-to-end. Typically this copied genetic material includes a region of the chromosome called 15q11-q13. Cells normally have two copies of each chromosome, one inherited from each parent. In people with isodicentric chromosome 15 syndrome, cells have the usual two copies of chromosome 15 plus the two extra copies of the segment of genetic material in the isodicentric chromosome. The extra genetic material disrupts the normal course of development, causing the characteristic features
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+STATUS: COMPLETED
+ROUGE-L: 0.9032
+BERTScore: 0.9504
+
+JAWABAN:
+No, isodicentric chromosome 15 syndrome is usually not inherited. The chromosomal change that causes the disorder typically occurs randomly during the formation of reproductive cells in a parent of the affected individual. Most affected individuals have no history of the disorder in their family.
+
+EVIDENCE:
+
+Evidence 1:
+Isodicentric chromosome 15 syndrome is usually not inherited. The chromosomal change that causes the disorder typically occurs as a random event during the formation of reproductive cells (eggs or sperm) in a parent of the affected individual. Most affected individuals have no history of the disorder in their family.
+
+Evidence 2:
+Isodicentric chromosome 15 syndrome results from the presence of an abnormal extra chromosome, called an isodicentric chromosome 15, in each cell. An isodicentric chromosome contains mirror-image segments of genetic material and has two constriction points (centromeres), rather than one centromere as in normal chromosomes. In isodicentric chromosome 15 syndrome, the isodicentric chromosome is made up of two extra copies of a segment of genetic material from chromosome 15, attached end-to-end. Typically this copied genetic material includes a region of the chromosome called 15q11-q13. Cells normally have two copies of each chromosome, one inherited from each parent. In people with isodicentric chromosome 15 syndrome, cells have the usual two copies of chromosome 15 plus the two extra copies of the segment of genetic material in the isodicentric chromosome. The extra genetic material disrupts the normal course of development, causing the characteristic features
+
+Evidence 3:
+Isodicentric chromosome 15 syndrome is a chromosome abnormality that affects many different parts of the body. As the name suggests, people with this condition have an extra chromosome (called an isodicentric chromosome 15) which is made of two pieces of chromosome 15 that are stuck together end-to-end. Although the severity of the condition and the associated features vary from person to person, common signs and symptoms include poor muscle tone in newborns; developmental delay; mild to severe intellectual disability; delayed or absent speech; behavioral abnormalities; and seizures. Most cases of isodicentric chromosome 15 syndrome occur sporadically in people with no family history of the condition. Treatment is based on the signs and symptoms present in each person.
+
+===========================================================================
+PAIR ID: QA0224
+BAHASA: ID
+
+PERTANYAAN:
+Apakah sindrom kromosom 15 isodisentrik diwarisi ?
+
+REFERENSI:
+Isodicentric chromosome 15 syndrome biasanya tidak diwarisi. Perubahan kromosom yang menyebabkan gangguan biasanya terjadi sebagai kejadian acak selama pembentukan sel reproduksi (telur atau sperma) pada orang tua dari individu yang terkena. Kebanyakan individu yang terkena tidak memiliki riwayat gangguan dalam keluarga mereka.
+
+---------------------------------------------------------------------------
+METODE: E5
+STATUS: COMPLETED
+ROUGE-L: 0.16
+BERTScore: 0.7383
+
+JAWABAN:
+Tidak, sindrom kromosom 15 isodisentrik biasanya tidak diwarisi.
+
+EVIDENCE:
+
+Evidence 1:
+Isodicentric chromosome 15 syndrome adalah kelainan kromosom yang mempengaruhi banyak bagian tubuh yang berbeda. Seperti namanya, orang dengan kondisi ini memiliki kromosom ekstra (disebut kromosom isodicentric 15) yang terdiri dari dua bagian kromosom 15 yang melekat satu sama lain dari ujung ke ujung. Meskipun tingkat keparahan kondisi dan ciri-ciri yang terkait bervariasi dari orang ke orang, tanda-tanda dan gejala umum termasuk ketegangan otot pada bayi baru lahir; keterlambatan perkembangan; cacat intelektual ringan hingga parah; keterlambatan atau tidak adanya ucapan; kelainan perilaku; dan kejang. Sebagian besar kasus sindrom kromosom 15 isodicentric terjadi secara sporadis pada orang-orang tanpa riwayat keluarga dari kondisi ini. Pengobatan didasarkan pada tanda-tanda dan gejala yang ada pada setiap orang.
+
+Evidence 2:
+Isodicentric chromosome 15 syndrome disebabkan oleh adanya kromosom ekstra abnormal, yang disebut kromosom isodicentric 15, di setiap sel. Kromosom isodicentric mengandung segmen gambar cermin material genetik dan memiliki dua titik penyempitan (centromeres), bukan satu centromere seperti pada kromosom normal. Pada sindrom kromosom 15 isodisentrik, kromosom isodisentrik terdiri dari dua salinan tambahan dari segmen materi genetik dari kromosom 15, yang melekat dari ujung ke ujung. Biasanya materi genetik yang disalin ini mencakup wilayah kromosom yang disebut 15q11-q13. Sel biasanya memiliki dua salinan dari setiap kromosom, satu diwarisi dari setiap orang tua. Pada orang dengan sindrom kromosom 15 isodicentric, sel-sel memiliki dua salinan kromosom 15 yang biasa ditambah dua salinan tambahan dari segmen materi genetik di kromosom isodicentric.
+
+Evidence 3:
+Isodicentric chromosome 15 syndrome biasanya tidak diwarisi. Perubahan kromosom yang menyebabkan gangguan biasanya terjadi sebagai kejadian acak selama pembentukan sel reproduksi (telur atau sperma) pada orang tua dari individu yang terkena. Kebanyakan individu yang terkena tidak memiliki riwayat gangguan dalam keluarga mereka.
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+STATUS: COMPLETED
+ROUGE-L: 0.6944
+BERTScore: 0.887
+
+JAWABAN:
+Tidak, sindrom kromosom 15 isodisentrik biasanya tidak diwarisi. Perubahan kromosom yang menyebabkan gangguan sering terjadi sebagai kejadian acak selama pembentukan telur atau sperma pada orang tua dari individu yang terkena.
+
+EVIDENCE:
+
+Evidence 1:
+Isodicentric chromosome 15 syndrome biasanya tidak diwarisi. Perubahan kromosom yang menyebabkan gangguan biasanya terjadi sebagai kejadian acak selama pembentukan sel reproduksi (telur atau sperma) pada orang tua dari individu yang terkena. Kebanyakan individu yang terkena tidak memiliki riwayat gangguan dalam keluarga mereka.
+
+Evidence 2:
+Isodicentric chromosome 15 syndrome disebabkan oleh adanya kromosom ekstra abnormal, yang disebut kromosom isodicentric 15, di setiap sel. Kromosom isodicentric mengandung segmen gambar cermin material genetik dan memiliki dua titik penyempitan (centromeres), bukan satu centromere seperti pada kromosom normal. Pada sindrom kromosom 15 isodisentrik, kromosom isodisentrik terdiri dari dua salinan tambahan dari segmen materi genetik dari kromosom 15, yang melekat dari ujung ke ujung. Biasanya materi genetik yang disalin ini mencakup wilayah kromosom yang disebut 15q11-q13. Sel biasanya memiliki dua salinan dari setiap kromosom, satu diwarisi dari setiap orang tua. Pada orang dengan sindrom kromosom 15 isodicentric, sel-sel memiliki dua salinan kromosom 15 yang biasa ditambah dua salinan tambahan dari segmen materi genetik di kromosom isodicentric.
+
+Evidence 3:
+Isodicentric chromosome 15 syndrome adalah kelainan kromosom yang mempengaruhi banyak bagian tubuh yang berbeda. Seperti namanya, orang dengan kondisi ini memiliki kromosom ekstra (disebut kromosom isodicentric 15) yang terdiri dari dua bagian kromosom 15 yang melekat satu sama lain dari ujung ke ujung. Meskipun tingkat keparahan kondisi dan ciri-ciri yang terkait bervariasi dari orang ke orang, tanda-tanda dan gejala umum termasuk ketegangan otot pada bayi baru lahir; keterlambatan perkembangan; cacat intelektual ringan hingga parah; keterlambatan atau tidak adanya ucapan; kelainan perilaku; dan kejang. Sebagian besar kasus sindrom kromosom 15 isodicentric terjadi secara sporadis pada orang-orang tanpa riwayat keluarga dari kondisi ini. Pengobatan didasarkan pada tanda-tanda dan gejala yang ada pada setiap orang.
+
+===========================================================================
+PAIR ID: QA0055
+BAHASA: EN
+
+PERTANYAAN:
+How to diagnose Hanhart syndrome ?
+
+REFERENSI:
+How is Hanhart syndrome diagnosed? A diagnosis of Hanhart syndrome is typically made based on the presence of characteristic signs and symptoms. In some cases, the diagnosis may be suspected before birth if concerning features are seen on ultrasound.
+
+---------------------------------------------------------------------------
+METODE: E5
+STATUS: COMPLETED
+ROUGE-L: 0.5152
+BERTScore: 0.7953
+
+JAWABAN:
+A diagnosis of Hanhart syndrome is typically made based on the presence of characteristic signs and symptoms. In some cases, the diagnosis may be suspected before birth if concerning features are seen on ultrasound. The signs and symptoms of Hanhart syndrome include small mouth, hypoglossia (short, incompletely developed tongue), absence or partial loss of fingers and/or toes, jaw abnormalities like micrognathia (small jaw), high-arched or narrow palate, missing or abnormally formed arms and/or legs, and sometimes paralysis of facial muscles. The severity of physical abnormalities varies widely among affected individuals.
+
+EVIDENCE:
+
+Evidence 1:
+How is Hanhart syndrome diagnosed? A diagnosis of Hanhart syndrome is typically made based on the presence of characteristic signs and symptoms. In some cases, the diagnosis may be suspected before birth if concerning features are seen on ultrasound.
+
+Evidence 2:
+Hanhart syndrome is a rare condition that primarily affects the craniofacial region and the limbs (arms and legs). People affected by this condition are often born with a short, incompletely developed tongue; absent or partially missing fingers and/or toes; abnormalities of the arms and/or legs; and an extremely small jaw. The severity of these physical abnormalities varies greatly among affected people, and children with this condition often have some, but not all, of the symptoms. The cause of Hanhart syndrome is not fully understood. Treatment depends on the signs and symptoms present in each person.
+
+Evidence 3:
+What are the signs and symptoms of Hanhart syndrome? The signs and symptoms of Hanhart syndrome vary, but may include: Small mouth Short, incompletely developed tongue (hypoglossia) Absent, partially missing, or shortened fingers and/or toes Jaw abnormalities such as micrognathia, retrognathia (receding jaw), or partially missing mandible (lower jaw) High-arched, narrow, or cleft palate Absent or unusually formed arms and/or legs Missing teeth Absence of major salivary glands Some infants with Hanhart syndrome may be born with paralysis of certain areas of the face. If the tongue and/or mouth are affected, this can worsen feeding difficulties that are already present due to the craniofacial abnormalities listed above. The severity of the physical abnormalities associated with Hanhart syndrome varies greatly among affected people, and children with this disorder often have some, but not all, of the symptoms. The Human Phenotype Ontology provides the following list of signs and symptoms
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+STATUS: COMPLETED
+ROUGE-L: 0.9315
+BERTScore: 0.9626
+
+JAWABAN:
+A diagnosis of Hanhart syndrome is typically made based on the presence of characteristic signs and symptoms. In some cases, the diagnosis may be suspected before birth if concerning features are seen on ultrasound.
+
+EVIDENCE:
+
+Evidence 1:
+How is Hanhart syndrome diagnosed? A diagnosis of Hanhart syndrome is typically made based on the presence of characteristic signs and symptoms. In some cases, the diagnosis may be suspected before birth if concerning features are seen on ultrasound.
+
+Evidence 2:
+Hanhart syndrome is a rare condition that primarily affects the craniofacial region and the limbs (arms and legs). People affected by this condition are often born with a short, incompletely developed tongue; absent or partially missing fingers and/or toes; abnormalities of the arms and/or legs; and an extremely small jaw. The severity of these physical abnormalities varies greatly among affected people, and children with this condition often have some, but not all, of the symptoms. The cause of Hanhart syndrome is not fully understood. Treatment depends on the signs and symptoms present in each person.
+
+Evidence 3:
+How is Hanhart syndrome treated? Because Hanhart syndrome affects many different systems of the body, medical management is often provided by a team of doctors and other healthcare professionals. Treatment for this condition varies because it depends on the signs and symptoms present in each person. For example, limb and/or craniofacial abnormalities may be treated with surgery and/or prostheses. Affected children may also need speech therapy, physical therapy, and/or occupational therapy.
+
+===========================================================================
+PAIR ID: QA0055
+BAHASA: ID
+
+PERTANYAAN:
+Bagaimana cara mendiagnosis sindrom Hanhart ?
+
+REFERENSI:
+Bagaimana didiagnosis sindrom Hanhart? Diagnosis sindrom Hanhart biasanya dibuat berdasarkan adanya tanda-tanda dan gejala karakteristik. Dalam beberapa kasus, diagnosis dapat dicurigai sebelum lahir jika ciri-ciri yang mengkhawatirkan terlihat pada ultrasound.
+
+---------------------------------------------------------------------------
+METODE: E5
+STATUS: COMPLETED
+ROUGE-L: 0.1636
+BERTScore: 0.6871
+
+JAWABAN:
+Didaftarkan sindrom Hanhart melalui diagnosa berdasarkan tanda-tanda dan gejala karakteristik, termasuk mulut kecil, lidah yang tidak sepenuhnya berkembang (hipoglosia), tidak ada, sebagian hilang, atau jari-jari dan/atau jari kaki yang disingkat, kelainan jamur seperti micrognathia, retrognathia (kaca mundur), atau sebagian hilang rahang (kaca bawah), kepalong tinggi, sempit, atau celah mulut, tidak ada atau lengan dan/atau kaki yang tidak biasa terbentuk, tidak ada gigi, tidak ada kelenjar air liur utama, dan kelumpuhan di daerah wajah tertentu.
+
+EVIDENCE:
+
+Evidence 1:
+Bagaimana didiagnosis sindrom Hanhart? Diagnosis sindrom Hanhart biasanya dibuat berdasarkan adanya tanda-tanda dan gejala karakteristik. Dalam beberapa kasus, diagnosis dapat dicurigai sebelum lahir jika ciri-ciri yang mengkhawatirkan terlihat pada ultrasound.
+
+Evidence 2:
+Apa tanda dan gejala sindrom Hanhart? Tanda-tanda dan gejala sindrom Hanhart bervariasi, tetapi dapat mencakup: mulut kecil, lidah yang tidak sepenuhnya berkembang (hipoglosia) Tidak ada, sebagian hilang, atau jari-jari dan/atau jari-jari kaki yang disingkat Kelainan jamur seperti micrognathia, retrognathia (kaca mundur), atau sebagian hilang rahang (kaca bawah) Kepalong tinggi, sempit, atau celah mulut Tidak ada atau lengan dan/atau kaki yang tidak biasa terbentuk Tidak ada gigi Tidak ada kelenjar air liur utama Beberapa bayi dengan sindrom Hanhart mungkin lahir dengan kelumpuhan di daerah wajah tertentu. Jika lidah dan/atau mulut terpengaruh, hal ini dapat memperburuk kesulitan makan yang sudah ada karena kelainan craniofacial yang tercantum di atas. Keparahan kelainan fisik yang terkait dengan sindrom Hanhart sangat bervariasi di antara orang yang terpengaruh, dan anak-anak dengan gangguan ini sering memiliki beberapa, tetapi tidak semua, gejala.
+
+Evidence 3:
+Sindrom Hanhart adalah kondisi langka yang terutama mempengaruhi wilayah craniofacial dan anggota tubuh (lutut dan kaki). Orang yang terkena kondisi ini sering lahir dengan lidah pendek, tidak sepenuhnya berkembang; hilang atau sebagian hilang jari dan / atau jari kaki; kelainan lengan dan / atau kaki; dan rahang yang sangat kecil. Keparahan kelainan fisik ini sangat bervariasi di antara orang yang terkena, dan anak-anak dengan kondisi ini sering memiliki beberapa, tetapi tidak semua, gejala. Penyebab sindrom Hanhart tidak sepenuhnya dipahami. Pengobatan tergantung pada tanda-tanda dan gejala yang ada pada setiap orang.
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+STATUS: COMPLETED
+ROUGE-L: 0.7302
+BERTScore: 0.9116
+
+JAWABAN:
+Dalam mendidik sindrom Hanhart, diagnosa biasanya dilakukan berdasarkan tanda-tanda dan gejala karakteristik yang ditemukan. Di beberapa kasus, diagnosis dapat dicurigai sebelum lahir jika ciri-ciri yang mengkhawatirkan terlihat pada ultraskop.
+
+EVIDENCE:
+
+Evidence 1:
+Bagaimana didiagnosis sindrom Hanhart? Diagnosis sindrom Hanhart biasanya dibuat berdasarkan adanya tanda-tanda dan gejala karakteristik. Dalam beberapa kasus, diagnosis dapat dicurigai sebelum lahir jika ciri-ciri yang mengkhawatirkan terlihat pada ultrasound.
+
+Evidence 2:
+Sindrom Hanhart adalah kondisi langka yang terutama mempengaruhi wilayah craniofacial dan anggota tubuh (lutut dan kaki). Orang yang terkena kondisi ini sering lahir dengan lidah pendek, tidak sepenuhnya berkembang; hilang atau sebagian hilang jari dan / atau jari kaki; kelainan lengan dan / atau kaki; dan rahang yang sangat kecil. Keparahan kelainan fisik ini sangat bervariasi di antara orang yang terkena, dan anak-anak dengan kondisi ini sering memiliki beberapa, tetapi tidak semua, gejala. Penyebab sindrom Hanhart tidak sepenuhnya dipahami. Pengobatan tergantung pada tanda-tanda dan gejala yang ada pada setiap orang.
+
+Evidence 3:
+Apa tanda dan gejala sindrom Hanhart? Tanda-tanda dan gejala sindrom Hanhart bervariasi, tetapi dapat mencakup: mulut kecil, lidah yang tidak sepenuhnya berkembang (hipoglosia) Tidak ada, sebagian hilang, atau jari-jari dan/atau jari-jari kaki yang disingkat Kelainan jamur seperti micrognathia, retrognathia (kaca mundur), atau sebagian hilang rahang (kaca bawah) Kepalong tinggi, sempit, atau celah mulut Tidak ada atau lengan dan/atau kaki yang tidak biasa terbentuk Tidak ada gigi Tidak ada kelenjar air liur utama Beberapa bayi dengan sindrom Hanhart mungkin lahir dengan kelumpuhan di daerah wajah tertentu. Jika lidah dan/atau mulut terpengaruh, hal ini dapat memperburuk kesulitan makan yang sudah ada karena kelainan craniofacial yang tercantum di atas. Keparahan kelainan fisik yang terkait dengan sindrom Hanhart sangat bervariasi di antara orang yang terpengaruh, dan anak-anak dengan gangguan ini sering memiliki beberapa, tetapi tidak semua, gejala.
+
+===========================================================================
+PAIR ID: QA0288
+BAHASA: ID
+
+PERTANYAAN:
+Apa itu lipofusinosis seroid neuronal tipe 5?
+
+REFERENSI:
+Neuronal ceroid lipofuscinosis 5 (CLN5-NCL) adalah kondisi langka yang mempengaruhi sistem saraf. Tanda-tanda dan gejala dari kondisi ini umumnya berkembang antara usia 4,5 dan 7 tahun, meskipun kasus awal kemudian telah dilaporkan. Orang yang terkena dapat mengalami kehilangan koordinasi otot (ataxia), kejang yang tidak merespon obat-obatan, getaran otot (myoclonus), gangguan penglihatan, dan penurunan kognitif / motorik. Hal ini terutama terjadi pada populasi Finlandia. CLN5-NCL disebabkan oleh perubahan (mutasi) dalam gen CLN5 dan diwarisi dengan cara resesif autosomal. Pilihan pengobatan terbatas pada terapi yang dapat membantu meringankan beberapa gejala.
+
+---------------------------------------------------------------------------
+METODE: E5
+STATUS: COMPLETED
+ROUGE-L: 0.7205
+BERTScore: 0.9197
+
+JAWABAN:
+Neuronal ceroid lipofuscinosis type 5 (CLN5-NCL) adalah kondisi langka yang mempengaruhi sistem saraf. Ia memiliki gejala yang umum mulai antara usia 4,5 hingga 7 tahun, termasuk kehilangan koordinasi otot (ataxia), kejang yang tidak merespon obat-obatan, getaran otot (myoclonus), gangguan penglihatan, dan penurunan kognitif/motorik. Ini lebih sering ditemui pada populasi Finlandia. CLN5-NCL disebabkan oleh perubahan (mutasi) dalam gen CLN5 dan diwarisi dengan cara resesif autosomal.
+
+EVIDENCE:
+
+Evidence 1:
+Neuronal ceroid lipofuscinosis 5 (CLN5-NCL) adalah kondisi langka yang mempengaruhi sistem saraf. Tanda-tanda dan gejala dari kondisi ini umumnya berkembang antara usia 4,5 dan 7 tahun, meskipun kasus awal kemudian telah dilaporkan. Orang yang terkena dapat mengalami kehilangan koordinasi otot (ataxia), kejang yang tidak merespon obat-obatan, getaran otot (myoclonus), gangguan penglihatan, dan penurunan kognitif / motorik. Hal ini terutama terjadi pada populasi Finlandia. CLN5-NCL disebabkan oleh perubahan (mutasi) dalam gen CLN5 dan diwarisi dengan cara resesif autosomal. Pilihan pengobatan terbatas pada terapi yang dapat membantu meringankan beberapa gejala.
+
+Evidence 2:
+Apa tanda-tanda dan gejala lipofuscinosis neuroid 5? Ontologi Fenotipe Manusia menyediakan daftar berikut tanda-tanda dan gejala lipofuscinosis neuroid 5. Jika ada informasi, tabel di bawah ini mencakup seberapa sering gejala terlihat pada orang dengan kondisi ini. Anda dapat menggunakan Kamus MedlinePlus untuk mencari definisi untuk istilah medis ini. Tanda-tanda dan Gejala Angka pasien (jika tersedia) Atrofi serebel 5% Disarthria 5% Dysdiadochokinesis 5% Dysmetria 5% Nystagmus 5% Elektrofisiologi sistem saraf yang tidak normal - Warisan resesif autosomal - Clumsiness - akumulasi intraseluler yang melengkung dari bahan penyimpanan lipopigmen autofluoresen - Regresi perkembangan - akumulasi intraseluler sidik jari dari bahan penyimpanan lipopigmen autofluoresen - Peningkatan neuronal Lipopigmen autofluoresen - Kecacatan intelektual - Kerusakan motorik - Myoclonus - Kehilangan penglihatan progresif - akumulasi intraseluler rektiliner lipopigmen autofluoresen
+
+Evidence 3:
+Lipofuscinosis neuronal dewasa adalah kondisi langka yang mempengaruhi sistem saraf. Tanda dan gejala biasanya dimulai sekitar usia 30, tetapi mereka dapat berkembang kapan saja antara remaja dan akhir dewasa. Ada dua bentuk lipofuscinosis neuroid dewasa yang dibedakan oleh penyebab genetik yang mendasarinya, mode warisan dan gejala tertentu: Tipe A ditandai dengan kombinasi kejang dan pukulan otot yang tidak terkendali (epilepsi mioklonik); demensia; kesulitan dengan koordinasi otot (ataxia); gerakan involuntary seperti getaran atau tik; dan disarthria. Hal ini disebabkan oleh perubahan (mutasi) dalam gen CLN6 atau PPT1 dan diwarisi dengan cara autosomal resesif. Tipe B berbagi banyak fitur dengan tipe A; namun, orang yang terkena juga mengalami kelainan perilaku dan tidak mengembangkan epilepsi miklonik atau disarteri. Hal ini dapat disebabkan oleh mutasi dalam gen DNAJC5 atau CTSF dan diwarisi dengan cara autosomal dominan. Pilihan pengobatan untuk neuronal dewasa
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+STATUS: COMPLETED
+ROUGE-L: 0.1239
+BERTScore: 0.7094
+
+JAWABAN:
+Tanda-tanda dan gejala lipofusinosis seroid neuronal tipe 5 termasuk atrofi serebel, dysmetria, nystagmus, dysdiadochokinesis, serta kerusakan motorik dan kemampuan komunikatif.
+
+EVIDENCE:
+
+Evidence 1:
+Apa tanda-tanda dan gejala lipofuscinosis neuroid 5? Ontologi Fenotipe Manusia menyediakan daftar berikut tanda-tanda dan gejala lipofuscinosis neuroid 5. Jika ada informasi, tabel di bawah ini mencakup seberapa sering gejala terlihat pada orang dengan kondisi ini. Anda dapat menggunakan Kamus MedlinePlus untuk mencari definisi untuk istilah medis ini. Tanda-tanda dan Gejala Angka pasien (jika tersedia) Atrofi serebel 5% Disarthria 5% Dysdiadochokinesis 5% Dysmetria 5% Nystagmus 5% Elektrofisiologi sistem saraf yang tidak normal - Warisan resesif autosomal - Clumsiness - akumulasi intraseluler yang melengkung dari bahan penyimpanan lipopigmen autofluoresen - Regresi perkembangan - akumulasi intraseluler sidik jari dari bahan penyimpanan lipopigmen autofluoresen - Peningkatan neuronal Lipopigmen autofluoresen - Kecacatan intelektual - Kerusakan motorik - Myoclonus - Kehilangan penglihatan progresif - akumulasi intraseluler rektiliner lipopigmen autofluoresen
+
+Evidence 2:
+Sumber-sumber ini membahas diagnosis atau pengelolaan lipofuscinosis neuroid akhir bayi: - Tinjauan Gen: Tinjauan Gen: Neuronal Ceroid-Lipofuscinoses - Genetic Testing Registry: Ceroid lipofuscinosis neuronal 5 - Genetic Testing Registry: Ceroid lipofuscinosis neuronal 6 - Genetic Testing Registry: Ceroid lipofuscinosis neuronal 7 - Genetic Testing Registry: Ceroid lipofuscinosis neuronal 8 - Genetic Testing Registry: Late-infantile neuronal ceroid lipofuscinosis - Genetic Testing Registry: Neuronal ceroid lipofuscinosis Sumber daya ini dari MedlinePlus menawarkan informasi tentang diagnosis dan pengelolaan berbagai kondisi kesehatan: - Tes diagnostik - Terapi obat - Bedah dan Rehabilitasi - Konseling Genetik - Perawatan Palliatif
+
+Evidence 3:
+Lipofuscinosis neuronal dewasa adalah kondisi langka yang mempengaruhi sistem saraf. Tanda dan gejala biasanya dimulai sekitar usia 30, tetapi mereka dapat berkembang kapan saja antara remaja dan akhir dewasa. Ada dua bentuk lipofuscinosis neuroid dewasa yang dibedakan oleh penyebab genetik yang mendasarinya, mode warisan dan gejala tertentu: Tipe A ditandai dengan kombinasi kejang dan pukulan otot yang tidak terkendali (epilepsi mioklonik); demensia; kesulitan dengan koordinasi otot (ataxia); gerakan involuntary seperti getaran atau tik; dan disarthria. Hal ini disebabkan oleh perubahan (mutasi) dalam gen CLN6 atau PPT1 dan diwarisi dengan cara autosomal resesif. Tipe B berbagi banyak fitur dengan tipe A; namun, orang yang terkena juga mengalami kelainan perilaku dan tidak mengembangkan epilepsi miklonik atau disarteri. Hal ini dapat disebabkan oleh mutasi dalam gen DNAJC5 atau CTSF dan diwarisi dengan cara autosomal dominan. Pilihan pengobatan untuk neuronal dewasa
+
+===========================================================================
+PAIR ID: QA0061
+BAHASA: EN
+
+PERTANYAAN:
+How to diagnose Chromosome 3p- syndrome ?
+
+REFERENSI:
+How is chromosome 3p- syndrome diagnosed? There are several different specialized tests that can be used to diagnose a chromosome 3p- syndrome. These include: Karyotype - a karyotype is a laboratory test that produces an image of a person's chromosomes. This test can be used to diagnose large deletions. FISH - a laboratory technique that is used to detect and locate a specific DNA sequence on a chromosome. During FISH, a chromosome is exposed to a small DNA sequence called a probe that has a fluorescent molecule attached to it. The probe sequence binds to its corresponding sequence on the chromosome. This test can be used in combination with karyotyping for deletions that are too small to be seen on karyotype, alone. However, FISH is only useful if the person ordering the test suspects there is a duplication of a specific region of 3p. Array CGH - a technology that detects deletions that are too small to be seen on karyotype.
+
+---------------------------------------------------------------------------
+METODE: E5
+STATUS: COMPLETED
+ROUGE-L: 0.5158
+BERTScore: 0.8488
+
+JAWABAN:
+There are several specialized tests that can be used to diagnose a chromosome 3p- syndrome:
+
+1. Karyotype - a laboratory test that produces an image of a person's chromosomes.
+2. FISH - a laboratory technique that detects and locates a specific DNA sequence on a chromosome.
+3. Array CGH - a technology that detects deletions that are too small to be seen on karyotype.
+
+EVIDENCE:
+
+Evidence 1:
+Chromosome 3p- syndrome is a rare chromosome abnormality that occurs when there is a missing copy of the genetic material located towards the end of the short arm (p) of chromosome 3. The severity of the condition and the signs and symptoms depend on the exact size and location of the deletion and which genes are involved. Some affected people appear to have no features or mild features, while others are more severely affected. Common symptoms shared by many people with this deletion include poor growth, developmental delay, intellectual disability, distinctive facial features, autism spectrum disorder, an unusually small head (microcephaly), and poor muscle tone (hypotonia). Most cases are not inherited, but people can pass the deletion on to their children. Treatment is based on the signs and symptoms present in each person.
+
+Evidence 2:
+How is chromosome 3p- syndrome diagnosed? There are several different specialized tests that can be used to diagnose a chromosome 3p- syndrome. These include: Karyotype - a karyotype is a laboratory test that produces an image of a person's chromosomes. This test can be used to diagnose large deletions. FISH - a laboratory technique that is used to detect and locate a specific DNA sequence on a chromosome. During FISH, a chromosome is exposed to a small DNA sequence called a probe that has a fluorescent molecule attached to it. The probe sequence binds to its corresponding sequence on the chromosome. This test can be used in combination with karyotyping for deletions that are too small to be seen on karyotype, alone. However, FISH is only useful if the person ordering the test suspects there is a duplication of a specific region of 3p. Array CGH - a technology that detects deletions that are too small to be seen on karyotype.
+
+Evidence 3:
+What are the signs and symptoms of Chromosome 3p- syndrome? The signs and symptoms of chromosome 3p- syndrome and the severity of the condition depend on the exact size and location of the deletion and which genes are involved. Some affected people appear to have no features or mild features, while others are more severely affected. Common symptoms shared by many people with this condition include: Growth problems both before and after birth Feeding difficulties Developmental delay Poor muscle tone (hypotonia) Intellectual disability Ptosis Distinctive facial features Microcephaly and/or unusual head shape Autism spectrum disorder Other features that may be seen include cleft palate; extra fingers and/or toes; gastrointestinal abnormalities; seizures; hearing impairment; kidney problems; and/or congenital heart defects. To read more about some of the signs and symptoms reported in people with 3p deletion syndrome, you can read Unique's disorder guide entitled '3p25 deletions.' The information in this guide is drawn partly from the published medical literature, and partly from Uni
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+STATUS: COMPLETED
+ROUGE-L: 0.1478
+BERTScore: 0.7125
+
+JAWABAN:
+Chromosome 3p- syndrome can be diagnosed through various specialized tests including karyotype, fluorescence in situ hybridization (FISH), and array comparative genomic hybridization (array CGH). These tests help identify the presence of a missing segment on chromosome 3, leading to the diagnosis of the syndrome.
+
+EVIDENCE:
+
+Evidence 1:
+How is chromosome 3p- syndrome diagnosed? There are several different specialized tests that can be used to diagnose a chromosome 3p- syndrome. These include: Karyotype - a karyotype is a laboratory test that produces an image of a person's chromosomes. This test can be used to diagnose large deletions. FISH - a laboratory technique that is used to detect and locate a specific DNA sequence on a chromosome. During FISH, a chromosome is exposed to a small DNA sequence called a probe that has a fluorescent molecule attached to it. The probe sequence binds to its corresponding sequence on the chromosome. This test can be used in combination with karyotyping for deletions that are too small to be seen on karyotype, alone. However, FISH is only useful if the person ordering the test suspects there is a duplication of a specific region of 3p. Array CGH - a technology that detects deletions that are too small to be seen on karyotype.
+
+Evidence 2:
+Chromosome 3p- syndrome is a rare chromosome abnormality that occurs when there is a missing copy of the genetic material located towards the end of the short arm (p) of chromosome 3. The severity of the condition and the signs and symptoms depend on the exact size and location of the deletion and which genes are involved. Some affected people appear to have no features or mild features, while others are more severely affected. Common symptoms shared by many people with this deletion include poor growth, developmental delay, intellectual disability, distinctive facial features, autism spectrum disorder, an unusually small head (microcephaly), and poor muscle tone (hypotonia). Most cases are not inherited, but people can pass the deletion on to their children. Treatment is based on the signs and symptoms present in each person.
+
+Evidence 3:
+How might chromosome 3p- syndrome be treated? Because chromosome 3p- syndrome affects many different systems of the body, medical management is often provided by a team of doctors and other healthcare professionals. Treatment for this deletion varies based on the signs and symptoms present in each person. For example, children with delayed motor milestones (i.e. walking) and/or muscle problems may be referred for physical or occupational therapy. Severe feeding difficulties may be treated temporarily with a nasogastric tube or a gastrostomy tube to ensure that a baby or child gets enough nutrients. Certain medications may be prescribed to treat seizures. Special education services are often necessary for children with intellectual disability. Surgery may be required to treat certain physical abnormalities such as cleft palate or congenital heart defects, if present. Please speak to your healthcare provider if you have any questions about your personal medical management plan.
+
+===== HASIL =====
+Total record: 12
+Output: /home/nandini/skripsi_kedua/outputs/evaluation/exp20e_case_comparison.csv
+STATUS: SELESAI

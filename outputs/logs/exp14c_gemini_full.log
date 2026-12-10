@@ -1,0 +1,1771 @@
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 1
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+2/1250 | QA0002 | en | label=1
+3/1250 | QA0003 | en | label=1
+4/1250 | QA0004 | en | label=1
+5/1250 | QA0004 | en | label=1
+6/1250 | QA0005 | en | label=1
+7/1250 | QA0005 | en | label=1
+8/1250 | QA0005 | en | label=0
+9/1250 | QA0006 | en | label=1
+10/1250 | QA0006 | en | label=0
+11/1250 | QA0007 | en | label=1
+12/1250 | QA0008 | en | label=1
+13/1250 | QA0008 | en | label=1
+14/1250 | QA0008 | en | label=1
+15/1250 | QA0008 | en | label=1
+16/1250 | QA0008 | en | label=1
+17/1250 | QA0008 | en | label=1
+18/1250 | QA0009 | en | label=1
+19/1250 | QA0010 | en | label=1
+20/1250 | QA0011 | en | label=1
+21/1250 | QA0012 | en | label=1
+22/1250 | QA0012 | en | label=1
+23/1250 | QA0013 | en | label=1
+24/1250 | QA0013 | en | label=0
+25/1250 | QA0014 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+26/1250 | QA0014 | en | label=1
+27/1250 | QA0014 | en | label=1
+28/1250 | QA0014 | en | label=1
+29/1250 | QA0014 | en | label=1
+30/1250 | QA0014 | en | label=1
+31/1250 | QA0015 | en | label=1
+32/1250 | QA0016 | en | label=1
+33/1250 | QA0017 | en | label=1
+34/1250 | QA0018 | en | label=1
+35/1250 | QA0018 | en | label=1
+36/1250 | QA0019 | en | label=1
+37/1250 | QA0019 | en | label=1
+38/1250 | QA0019 | en | label=0
+39/1250 | QA0020 | en | label=1
+40/1250 | QA0021 | en | label=1
+41/1250 | QA0022 | en | label=1
+42/1250 | QA0023 | en | label=1
+43/1250 | QA0023 | en | label=1
+44/1250 | QA0023 | en | label=0
+45/1250 | QA0024 | en | label=1
+46/1250 | QA0024 | en | label=1
+47/1250 | QA0024 | en | label=1
+48/1250 | QA0024 | en | label=1
+49/1250 | QA0024 | en | label=0
+50/1250 | QA0025 | en | label=1
+51/1250 | QA0025 | en | label=0
+52/1250 | QA0026 | en | label=1
+53/1250 | QA0027 | en | label=1
+54/1250 | QA0027 | en | label=1
+55/1250 | QA0028 | en | label=1
+56/1250 | QA0029 | en | label=1
+57/1250 | QA0030 | en | label=1
+58/1250 | QA0030 | en | label=1
+59/1250 | QA0030 | en | label=1
+60/1250 | QA0030 | en | label=0
+61/1250 | QA0031 | en | label=1
+62/1250 | QA0031 | en | label=1
+63/1250 | QA0031 | en | label=1
+64/1250 | QA0031 | en | label=1
+65/1250 | QA0032 | en | label=1
+66/1250 | QA0032 | en | label=1
+67/1250 | QA0033 | en | label=0
+68/1250 | QA0034 | en | label=1
+69/1250 | QA0035 | en | label=0
+70/1250 | QA0036 | en | label=1
+71/1250 | QA0037 | en | label=1
+72/1250 | QA0038 | en | label=1
+73/1250 | QA0038 | en | label=1
+74/1250 | QA0039 | en | label=0
+75/1250 | QA0040 | en | label=1
+76/1250 | QA0041 | en | label=1
+77/1250 | QA0041 | en | label=0
+78/1250 | QA0042 | en | label=0
+79/1250 | QA0042 | en | label=0
+
+Berhenti pada baris 80: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17.260509625s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 79
+Label relevan (1): 65
+Label tidak relevan (0): 14
+Belum dianotasi: 1171
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 79
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+80/1250 | QA0042 | en | label=0
+81/1250 | QA0042 | en | label=0
+82/1250 | QA0042 | en | label=0
+83/1250 | QA0042 | en | label=0
+84/1250 | QA0043 | en | label=1
+85/1250 | QA0043 | en | label=1
+86/1250 | QA0044 | en | label=1
+87/1250 | QA0044 | en | label=1
+88/1250 | QA0045 | en | label=1
+89/1250 | QA0046 | en | label=1
+90/1250 | QA0046 | en | label=1
+91/1250 | QA0046 | en | label=1
+92/1250 | QA0047 | en | label=1
+93/1250 | QA0048 | en | label=1
+94/1250 | QA0049 | en | label=1
+95/1250 | QA0049 | en | label=1
+96/1250 | QA0050 | en | label=1
+97/1250 | QA0051 | en | label=0
+98/1250 | QA0052 | en | label=0
+99/1250 | QA0052 | en | label=0
+100/1250 | QA0052 | en | label=1
+101/1250 | QA0052 | en | label=1
+102/1250 | QA0052 | en | label=0
+103/1250 | QA0052 | en | label=1
+104/1250 | QA0052 | en | label=1
+105/1250 | QA0052 | en | label=0
+106/1250 | QA0053 | en | label=1
+107/1250 | QA0054 | en | label=0
+108/1250 | QA0055 | en | label=1
+109/1250 | QA0056 | en | label=1
+110/1250 | QA0056 | en | label=0
+111/1250 | QA0057 | en | label=0
+112/1250 | QA0057 | en | label=0
+113/1250 | QA0057 | en | label=0
+114/1250 | QA0057 | en | label=1
+115/1250 | QA0057 | en | label=1
+116/1250 | QA0057 | en | label=0
+117/1250 | QA0058 | en | label=1
+118/1250 | QA0058 | en | label=0
+119/1250 | QA0059 | en | label=1
+120/1250 | QA0059 | en | label=1
+121/1250 | QA0060 | en | label=0
+122/1250 | QA0061 | en | label=1
+123/1250 | QA0062 | en | label=1
+124/1250 | QA0063 | en | label=1
+125/1250 | QA0064 | en | label=1
+126/1250 | QA0064 | en | label=1
+127/1250 | QA0064 | en | label=0
+128/1250 | QA0065 | en | label=1
+129/1250 | QA0065 | en | label=1
+130/1250 | QA0066 | en | label=1
+131/1250 | QA0066 | en | label=1
+132/1250 | QA0067 | en | label=1
+133/1250 | QA0067 | en | label=1
+134/1250 | QA0067 | en | label=0
+135/1250 | QA0067 | en | label=1
+136/1250 | QA0067 | en | label=1
+137/1250 | QA0067 | en | label=1
+138/1250 | QA0067 | en | label=1
+139/1250 | QA0067 | en | label=1
+140/1250 | QA0067 | en | label=1
+141/1250 | QA0067 | en | label=0
+142/1250 | QA0067 | en | label=1
+143/1250 | QA0067 | en | label=1
+144/1250 | QA0068 | en | label=1
+145/1250 | QA0069 | en | label=1
+146/1250 | QA0070 | en | label=1
+147/1250 | QA0071 | en | label=1
+148/1250 | QA0072 | en | label=1
+149/1250 | QA0073 | en | label=1
+150/1250 | QA0074 | en | label=1
+151/1250 | QA0075 | en | label=1
+152/1250 | QA0076 | en | label=1
+153/1250 | QA0077 | en | label=1
+154/1250 | QA0077 | en | label=1
+155/1250 | QA0077 | en | label=1
+156/1250 | QA0077 | en | label=0
+157/1250 | QA0077 | en | label=0
+158/1250 | QA0077 | en | label=0
+159/1250 | QA0077 | en | label=1
+160/1250 | QA0077 | en | label=1
+161/1250 | QA0077 | en | label=1
+162/1250 | QA0077 | en | label=1
+163/1250 | QA0078 | en | label=1
+164/1250 | QA0078 | en | label=1
+165/1250 | QA0078 | en | label=1
+166/1250 | QA0079 | en | label=1
+167/1250 | QA0079 | en | label=1
+168/1250 | QA0079 | en | label=0
+169/1250 | QA0079 | en | label=0
+170/1250 | QA0079 | en | label=0
+171/1250 | QA0079 | en | label=1
+172/1250 | QA0079 | en | label=1
+173/1250 | QA0079 | en | label=1
+174/1250 | QA0079 | en | label=1
+175/1250 | QA0079 | en | label=1
+176/1250 | QA0079 | en | label=1
+177/1250 | QA0080 | en | label=1
+178/1250 | QA0081 | en | label=1
+179/1250 | QA0082 | en | label=1
+180/1250 | QA0082 | en | label=0
+181/1250 | QA0082 | en | label=1
+182/1250 | QA0082 | en | label=0
+183/1250 | QA0083 | en | label=1
+184/1250 | QA0084 | en | label=1
+185/1250 | QA0085 | en | label=1
+186/1250 | QA0086 | en | label=1
+187/1250 | QA0087 | en | label=1
+188/1250 | QA0087 | en | label=0
+189/1250 | QA0087 | en | label=0
+190/1250 | QA0088 | en | label=1
+191/1250 | QA0088 | en | label=0
+192/1250 | QA0089 | en | label=1
+193/1250 | QA0090 | en | label=1
+194/1250 | QA0090 | en | label=1
+195/1250 | QA0090 | en | label=1
+196/1250 | QA0091 | en | label=1
+197/1250 | QA0091 | en | label=1
+198/1250 | QA0091 | en | label=1
+199/1250 | QA0092 | en | label=1
+200/1250 | QA0093 | en | label=0
+201/1250 | QA0094 | en | label=1
+202/1250 | QA0095 | en | label=1
+203/1250 | QA0095 | en | label=0
+204/1250 | QA0096 | en | label=1
+205/1250 | QA0097 | en | label=1
+206/1250 | QA0097 | en | label=1
+207/1250 | QA0098 | en | label=0
+208/1250 | QA0099 | en | label=1
+209/1250 | QA0099 | en | label=0
+210/1250 | QA0099 | en | label=1
+211/1250 | QA0099 | en | label=0
+212/1250 | QA0100 | en | label=1
+213/1250 | QA0100 | en | label=1
+214/1250 | QA0101 | en | label=1
+215/1250 | QA0101 | en | label=1
+216/1250 | QA0102 | en | label=1
+217/1250 | QA0103 | en | label=1
+218/1250 | QA0103 | en | label=1
+219/1250 | QA0104 | en | label=1
+220/1250 | QA0105 | en | label=1
+221/1250 | QA0105 | en | label=1
+222/1250 | QA0106 | en | label=1
+223/1250 | QA0106 | en | label=1
+224/1250 | QA0106 | en | label=1
+225/1250 | QA0106 | en | label=1
+226/1250 | QA0106 | en | label=1
+227/1250 | QA0106 | en | label=1
+228/1250 | QA0106 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+229/1250 | QA0106 | en | label=1
+230/1250 | QA0106 | en | label=1
+231/1250 | QA0107 | en | label=1
+232/1250 | QA0108 | en | label=1
+233/1250 | QA0108 | en | label=1
+234/1250 | QA0109 | en | label=1
+235/1250 | QA0109 | en | label=0
+236/1250 | QA0110 | en | label=0
+237/1250 | QA0111 | en | label=0
+238/1250 | QA0112 | en | label=0
+239/1250 | QA0113 | en | label=1
+240/1250 | QA0114 | en | label=0
+241/1250 | QA0115 | en | label=1
+242/1250 | QA0116 | en | label=1
+243/1250 | QA0116 | en | label=0
+244/1250 | QA0116 | en | label=0
+245/1250 | QA0116 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+246/1250 | QA0116 | en | label=1
+247/1250 | QA0116 | en | label=1
+248/1250 | QA0116 | en | label=1
+249/1250 | QA0116 | en | label=1
+250/1250 | QA0116 | en | label=1
+251/1250 | QA0116 | en | label=1
+252/1250 | QA0116 | en | label=1
+253/1250 | QA0116 | en | label=0
+254/1250 | QA0116 | en | label=0
+255/1250 | QA0116 | en | label=1
+256/1250 | QA0116 | en | label=1
+257/1250 | QA0116 | en | label=1
+258/1250 | QA0116 | en | label=1
+259/1250 | QA0116 | en | label=1
+260/1250 | QA0116 | en | label=1
+261/1250 | QA0116 | en | label=1
+262/1250 | QA0116 | en | label=1
+263/1250 | QA0116 | en | label=1
+264/1250 | QA0116 | en | label=1
+265/1250 | QA0116 | en | label=1
+266/1250 | QA0117 | en | label=0
+267/1250 | QA0118 | en | label=1
+268/1250 | QA0119 | en | label=1
+269/1250 | QA0119 | en | label=1
+270/1250 | QA0119 | en | label=1
+271/1250 | QA0120 | en | label=1
+272/1250 | QA0121 | en | label=1
+273/1250 | QA0121 | en | label=1
+274/1250 | QA0121 | en | label=0
+275/1250 | QA0122 | en | label=1
+276/1250 | QA0122 | en | label=1
+277/1250 | QA0123 | en | label=1
+278/1250 | QA0123 | en | label=1
+279/1250 | QA0123 | en | label=1
+280/1250 | QA0123 | en | label=0
+281/1250 | QA0124 | en | label=1
+282/1250 | QA0125 | en | label=1
+283/1250 | QA0126 | en | label=1
+284/1250 | QA0127 | en | label=1
+285/1250 | QA0127 | en | label=1
+286/1250 | QA0127 | en | label=1
+287/1250 | QA0128 | en | label=1
+288/1250 | QA0128 | en | label=0
+289/1250 | QA0129 | en | label=1
+290/1250 | QA0130 | en | label=1
+291/1250 | QA0131 | en | label=1
+292/1250 | QA0131 | en | label=0
+293/1250 | QA0132 | en | label=1
+294/1250 | QA0133 | en | label=1
+295/1250 | QA0134 | en | label=1
+296/1250 | QA0134 | en | label=1
+297/1250 | QA0134 | en | label=1
+298/1250 | QA0134 | en | label=1
+299/1250 | QA0134 | en | label=1
+300/1250 | QA0134 | en | label=1
+301/1250 | QA0134 | en | label=0
+302/1250 | QA0134 | en | label=0
+303/1250 | QA0134 | en | label=0
+304/1250 | QA0134 | en | label=0
+305/1250 | QA0134 | en | label=0
+306/1250 | QA0134 | en | label=0
+307/1250 | QA0134 | en | label=0
+308/1250 | QA0134 | en | label=1
+309/1250 | QA0134 | en | label=1
+310/1250 | QA0135 | en | label=0
+311/1250 | QA0136 | en | label=1
+312/1250 | QA0136 | en | label=1
+313/1250 | QA0137 | en | label=1
+314/1250 | QA0138 | en | label=1
+315/1250 | QA0138 | en | label=0
+316/1250 | QA0139 | en | label=1
+317/1250 | QA0139 | en | label=0
+318/1250 | QA0140 | en | label=1
+319/1250 | QA0141 | en | label=1
+320/1250 | QA0142 | en | label=1
+321/1250 | QA0142 | en | label=1
+322/1250 | QA0142 | en | label=1
+323/1250 | QA0142 | en | label=1
+324/1250 | QA0142 | en | label=0
+325/1250 | QA0142 | en | label=1
+326/1250 | QA0142 | en | label=0
+327/1250 | QA0142 | en | label=1
+328/1250 | QA0143 | en | label=1
+329/1250 | QA0144 | en | label=1
+330/1250 | QA0144 | en | label=1
+331/1250 | QA0145 | en | label=1
+332/1250 | QA0145 | en | label=1
+333/1250 | QA0145 | en | label=1
+334/1250 | QA0145 | en | label=1
+335/1250 | QA0145 | en | label=0
+336/1250 | QA0146 | en | label=1
+337/1250 | QA0147 | en | label=1
+338/1250 | QA0148 | en | label=1
+339/1250 | QA0148 | en | label=1
+340/1250 | QA0149 | en | label=1
+341/1250 | QA0149 | en | label=1
+342/1250 | QA0149 | en | label=1
+343/1250 | QA0150 | en | label=1
+344/1250 | QA0151 | en | label=1
+345/1250 | QA0151 | en | label=1
+346/1250 | QA0152 | en | label=1
+347/1250 | QA0153 | en | label=1
+348/1250 | QA0154 | en | label=1
+349/1250 | QA0155 | en | label=0
+350/1250 | QA0156 | en | label=0
+351/1250 | QA0157 | en | label=0
+352/1250 | QA0158 | en | label=1
+353/1250 | QA0158 | en | label=1
+354/1250 | QA0158 | en | label=0
+355/1250 | QA0159 | en | label=1
+356/1250 | QA0160 | en | label=1
+357/1250 | QA0161 | en | label=1
+358/1250 | QA0161 | en | label=1
+359/1250 | QA0161 | en | label=0
+360/1250 | QA0162 | en | label=1
+361/1250 | QA0162 | en | label=1
+362/1250 | QA0163 | en | label=1
+363/1250 | QA0164 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+364/1250 | QA0165 | en | label=1
+365/1250 | QA0165 | en | label=1
+366/1250 | QA0166 | en | label=1
+367/1250 | QA0167 | en | label=1
+368/1250 | QA0167 | en | label=1
+369/1250 | QA0167 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+370/1250 | QA0167 | en | label=1
+371/1250 | QA0167 | en | label=1
+372/1250 | QA0167 | en | label=1
+373/1250 | QA0168 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+374/1250 | QA0169 | en | label=1
+375/1250 | QA0170 | en | label=1
+376/1250 | QA0171 | en | label=1
+377/1250 | QA0171 | en | label=1
+378/1250 | QA0171 | en | label=0
+379/1250 | QA0172 | en | label=0
+380/1250 | QA0172 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+381/1250 | QA0173 | en | label=1
+382/1250 | QA0174 | en | label=1
+383/1250 | QA0174 | en | label=1
+384/1250 | QA0174 | en | label=1
+385/1250 | QA0174 | en | label=1
+386/1250 | QA0175 | en | label=1
+387/1250 | QA0176 | en | label=1
+388/1250 | QA0176 | en | label=1
+389/1250 | QA0177 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+390/1250 | QA0177 | en | label=0
+391/1250 | QA0177 | en | label=0
+392/1250 | QA0177 | en | label=0
+393/1250 | QA0177 | en | label=0
+394/1250 | QA0177 | en | label=1
+395/1250 | QA0177 | en | label=1
+396/1250 | QA0178 | en | label=1
+397/1250 | QA0178 | en | label=1
+398/1250 | QA0179 | en | label=0
+399/1250 | QA0179 | en | label=0
+400/1250 | QA0180 | en | label=1
+401/1250 | QA0180 | en | label=0
+402/1250 | QA0180 | en | label=0
+403/1250 | QA0180 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+404/1250 | QA0180 | en | label=1
+405/1250 | QA0180 | en | label=1
+406/1250 | QA0180 | en | label=1
+407/1250 | QA0180 | en | label=1
+408/1250 | QA0180 | en | label=1
+409/1250 | QA0180 | en | label=1
+410/1250 | QA0180 | en | label=1
+411/1250 | QA0180 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+412/1250 | QA0180 | en | label=0
+413/1250 | QA0180 | en | label=0
+414/1250 | QA0180 | en | label=1
+415/1250 | QA0180 | en | label=1
+416/1250 | QA0180 | en | label=1
+417/1250 | QA0181 | en | label=1
+418/1250 | QA0182 | en | label=1
+419/1250 | QA0183 | en | label=1
+420/1250 | QA0184 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+Server sementara bermasalah. Retry 3/3 dalam 20.4 detik...
+421/1250 | QA0184 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+422/1250 | QA0185 | en | label=1
+423/1250 | QA0185 | en | label=1
+424/1250 | QA0186 | en | label=1
+425/1250 | QA0187 | en | label=1
+426/1250 | QA0188 | en | label=1
+427/1250 | QA0189 | en | label=1
+428/1250 | QA0189 | en | label=1
+429/1250 | QA0189 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+430/1250 | QA0190 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+431/1250 | QA0190 | en | label=0
+432/1250 | QA0191 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+433/1250 | QA0192 | en | label=1
+434/1250 | QA0192 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+435/1250 | QA0193 | en | label=0
+436/1250 | QA0193 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+437/1250 | QA0194 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+438/1250 | QA0194 | en | label=1
+439/1250 | QA0194 | en | label=1
+440/1250 | QA0195 | en | label=0
+441/1250 | QA0195 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+442/1250 | QA0196 | en | label=0
+443/1250 | QA0197 | en | label=0
+444/1250 | QA0198 | en | label=1
+445/1250 | QA0199 | en | label=1
+446/1250 | QA0200 | en | label=0
+447/1250 | QA0201 | en | label=1
+448/1250 | QA0201 | en | label=1
+449/1250 | QA0202 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+450/1250 | QA0203 | en | label=1
+451/1250 | QA0204 | en | label=1
+452/1250 | QA0205 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+453/1250 | QA0206 | en | label=1
+454/1250 | QA0206 | en | label=0
+455/1250 | QA0207 | en | label=1
+456/1250 | QA0208 | en | label=1
+457/1250 | QA0209 | en | label=1
+458/1250 | QA0210 | en | label=1
+459/1250 | QA0211 | en | label=1
+460/1250 | QA0211 | en | label=1
+461/1250 | QA0211 | en | label=1
+462/1250 | QA0212 | en | label=1
+463/1250 | QA0213 | en | label=1
+464/1250 | QA0213 | en | label=0
+465/1250 | QA0213 | en | label=0
+466/1250 | QA0214 | en | label=0
+467/1250 | QA0215 | en | label=0
+468/1250 | QA0216 | en | label=1
+469/1250 | QA0216 | en | label=0
+470/1250 | QA0216 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+471/1250 | QA0217 | en | label=1
+472/1250 | QA0217 | en | label=0
+473/1250 | QA0218 | en | label=1
+
+Berhenti pada baris 474: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 12h54m28.45501281s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '46468s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 473
+Label relevan (1): 358
+Label tidak relevan (0): 115
+Belum dianotasi: 777
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 473
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+474/1250 | QA0218 | en | label=1
+
+Berhenti pada baris 475: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 11h8m11.801245414s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '40091s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 474
+Label relevan (1): 359
+Label tidak relevan (0): 115
+Belum dianotasi: 776
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 474
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+475/1250 | QA0218 | en | label=0
+476/1250 | QA0218 | en | label=1
+477/1250 | QA0218 | en | label=1
+
+Berhenti pada baris 478: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9h58m21.693925446s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '35901s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 477
+Label relevan (1): 361
+Label tidak relevan (0): 116
+Belum dianotasi: 773
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 477
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 478: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9h57m14.026664282s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '35834s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 477
+Label relevan (1): 361
+Label tidak relevan (0): 116
+Belum dianotasi: 773
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 477
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 478: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9h16m3.776627276s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33363s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 477
+Label relevan (1): 361
+Label tidak relevan (0): 116
+Belum dianotasi: 773
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 477
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 478: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9h15m47.54947608s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33347s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 477
+Label relevan (1): 361
+Label tidak relevan (0): 116
+Belum dianotasi: 773
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 477
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 478: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9h10m21.098937655s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33021s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 477
+Label relevan (1): 361
+Label tidak relevan (0): 116
+Belum dianotasi: 773
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+Traceback (most recent call last):
+  File "/home/nandini/skripsi_kedua/scripts/12_annotate_gemini.py", line 488, in <module>
+    main()
+  File "/home/nandini/skripsi_kedua/scripts/12_annotate_gemini.py", line 377, in main
+    raise RuntimeError(
+RuntimeError: GEMINI_API_KEY atau GOOGLE_API_KEY belum tersedia.
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 477
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+478/1250 | QA0218 | en | label=0
+479/1250 | QA0218 | en | label=1
+480/1250 | QA0218 | en | label=1
+481/1250 | QA0219 | en | label=1
+482/1250 | QA0220 | en | label=1
+483/1250 | QA0221 | en | label=1
+484/1250 | QA0222 | en | label=1
+485/1250 | QA0222 | en | label=1
+486/1250 | QA0223 | en | label=1
+487/1250 | QA0223 | en | label=1
+488/1250 | QA0223 | en | label=1
+489/1250 | QA0223 | en | label=0
+490/1250 | QA0224 | en | label=1
+491/1250 | QA0225 | en | label=1
+492/1250 | QA0226 | en | label=1
+493/1250 | QA0227 | en | label=1
+494/1250 | QA0227 | en | label=1
+495/1250 | QA0228 | en | label=1
+496/1250 | QA0229 | en | label=1
+497/1250 | QA0229 | en | label=1
+498/1250 | QA0229 | en | label=1
+499/1250 | QA0229 | en | label=0
+500/1250 | QA0230 | en | label=1
+501/1250 | QA0230 | en | label=1
+502/1250 | QA0230 | en | label=1
+503/1250 | QA0231 | en | label=1
+504/1250 | QA0232 | en | label=1
+505/1250 | QA0232 | en | label=1
+506/1250 | QA0233 | en | label=1
+507/1250 | QA0234 | en | label=0
+508/1250 | QA0235 | en | label=1
+509/1250 | QA0236 | en | label=1
+510/1250 | QA0236 | en | label=1
+511/1250 | QA0237 | en | label=1
+512/1250 | QA0237 | en | label=1
+513/1250 | QA0237 | en | label=1
+514/1250 | QA0237 | en | label=0
+515/1250 | QA0238 | en | label=1
+516/1250 | QA0238 | en | label=1
+517/1250 | QA0239 | en | label=1
+518/1250 | QA0240 | en | label=1
+519/1250 | QA0240 | en | label=0
+520/1250 | QA0241 | en | label=1
+521/1250 | QA0241 | en | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+522/1250 | QA0242 | en | label=1
+523/1250 | QA0243 | en | label=1
+524/1250 | QA0243 | en | label=0
+525/1250 | QA0244 | en | label=1
+526/1250 | QA0244 | en | label=1
+527/1250 | QA0245 | en | label=1
+528/1250 | QA0245 | en | label=1
+529/1250 | QA0246 | en | label=1
+530/1250 | QA0246 | en | label=1
+531/1250 | QA0246 | en | label=1
+532/1250 | QA0247 | en | label=1
+533/1250 | QA0248 | en | label=0
+534/1250 | QA0249 | en | label=1
+535/1250 | QA0249 | en | label=1
+536/1250 | QA0249 | en | label=0
+537/1250 | QA0250 | en | label=1
+538/1250 | QA0250 | en | label=0
+539/1250 | QA0250 | en | label=0
+540/1250 | QA0251 | en | label=1
+541/1250 | QA0252 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+542/1250 | QA0253 | en | label=1
+543/1250 | QA0253 | en | label=1
+544/1250 | QA0254 | en | label=1
+545/1250 | QA0254 | en | label=0
+546/1250 | QA0255 | en | label=1
+547/1250 | QA0256 | en | label=1
+548/1250 | QA0257 | en | label=1
+549/1250 | QA0257 | en | label=1
+550/1250 | QA0257 | en | label=1
+551/1250 | QA0257 | en | label=1
+552/1250 | QA0258 | en | label=1
+553/1250 | QA0258 | en | label=1
+554/1250 | QA0258 | en | label=1
+555/1250 | QA0258 | en | label=1
+556/1250 | QA0259 | en | label=0
+557/1250 | QA0260 | en | label=1
+558/1250 | QA0260 | en | label=1
+559/1250 | QA0261 | en | label=1
+560/1250 | QA0262 | en | label=1
+561/1250 | QA0263 | en | label=1
+562/1250 | QA0264 | en | label=0
+563/1250 | QA0265 | en | label=1
+564/1250 | QA0265 | en | label=0
+565/1250 | QA0266 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+566/1250 | QA0266 | en | label=0
+567/1250 | QA0267 | en | label=1
+568/1250 | QA0268 | en | label=1
+569/1250 | QA0269 | en | label=1
+570/1250 | QA0270 | en | label=1
+571/1250 | QA0270 | en | label=1
+572/1250 | QA0270 | en | label=1
+573/1250 | QA0270 | en | label=1
+574/1250 | QA0270 | en | label=1
+575/1250 | QA0270 | en | label=1
+576/1250 | QA0271 | en | label=1
+577/1250 | QA0272 | en | label=1
+578/1250 | QA0273 | en | label=1
+579/1250 | QA0274 | en | label=1
+580/1250 | QA0275 | en | label=1
+581/1250 | QA0276 | en | label=1
+582/1250 | QA0276 | en | label=1
+583/1250 | QA0276 | en | label=1
+584/1250 | QA0276 | en | label=1
+585/1250 | QA0277 | en | label=0
+586/1250 | QA0278 | en | label=0
+587/1250 | QA0278 | en | label=1
+588/1250 | QA0278 | en | label=1
+589/1250 | QA0278 | en | label=0
+590/1250 | QA0279 | en | label=1
+591/1250 | QA0279 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+592/1250 | QA0279 | en | label=1
+593/1250 | QA0279 | en | label=1
+594/1250 | QA0279 | en | label=1
+595/1250 | QA0279 | en | label=0
+596/1250 | QA0280 | en | label=1
+597/1250 | QA0280 | en | label=1
+598/1250 | QA0280 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+599/1250 | QA0281 | en | label=1
+600/1250 | QA0282 | en | label=1
+601/1250 | QA0283 | en | label=1
+602/1250 | QA0283 | en | label=1
+603/1250 | QA0284 | en | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+604/1250 | QA0285 | en | label=1
+605/1250 | QA0286 | en | label=1
+606/1250 | QA0286 | en | label=0
+607/1250 | QA0287 | en | label=0
+608/1250 | QA0288 | en | label=1
+609/1250 | QA0289 | en | label=0
+610/1250 | QA0290 | en | label=1
+611/1250 | QA0290 | en | label=1
+612/1250 | QA0290 | en | label=1
+613/1250 | QA0290 | en | label=1
+614/1250 | QA0291 | en | label=0
+615/1250 | QA0292 | en | label=1
+616/1250 | QA0292 | en | label=1
+617/1250 | QA0293 | en | label=1
+618/1250 | QA0294 | en | label=1
+619/1250 | QA0295 | en | label=1
+620/1250 | QA0296 | en | label=1
+621/1250 | QA0297 | en | label=0
+622/1250 | QA0298 | en | label=1
+623/1250 | QA0299 | en | label=1
+624/1250 | QA0299 | en | label=1
+625/1250 | QA0300 | en | label=1
+626/1250 | QA0001 | id | label=1
+627/1250 | QA0002 | id | label=1
+628/1250 | QA0003 | id | label=1
+629/1250 | QA0004 | id | label=1
+630/1250 | QA0004 | id | label=1
+631/1250 | QA0005 | id | label=1
+632/1250 | QA0005 | id | label=1
+633/1250 | QA0005 | id | label=0
+634/1250 | QA0006 | id | label=1
+635/1250 | QA0006 | id | label=0
+636/1250 | QA0007 | id | label=1
+637/1250 | QA0008 | id | label=1
+638/1250 | QA0008 | id | label=1
+639/1250 | QA0008 | id | label=1
+640/1250 | QA0008 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+641/1250 | QA0008 | id | label=1
+642/1250 | QA0008 | id | label=1
+643/1250 | QA0009 | id | label=1
+644/1250 | QA0010 | id | label=1
+645/1250 | QA0011 | id | label=1
+646/1250 | QA0012 | id | label=1
+647/1250 | QA0012 | id | label=1
+648/1250 | QA0013 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+649/1250 | QA0013 | id | label=0
+650/1250 | QA0014 | id | label=1
+651/1250 | QA0014 | id | label=1
+652/1250 | QA0014 | id | label=1
+653/1250 | QA0014 | id | label=1
+654/1250 | QA0014 | id | label=1
+655/1250 | QA0014 | id | label=1
+656/1250 | QA0015 | id | label=1
+657/1250 | QA0016 | id | label=1
+658/1250 | QA0017 | id | label=1
+659/1250 | QA0018 | id | label=1
+660/1250 | QA0018 | id | label=1
+661/1250 | QA0019 | id | label=1
+662/1250 | QA0019 | id | label=1
+663/1250 | QA0019 | id | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+664/1250 | QA0020 | id | label=1
+665/1250 | QA0021 | id | label=1
+666/1250 | QA0022 | id | label=1
+667/1250 | QA0023 | id | label=1
+668/1250 | QA0023 | id | label=1
+669/1250 | QA0023 | id | label=0
+670/1250 | QA0024 | id | label=1
+671/1250 | QA0024 | id | label=1
+672/1250 | QA0024 | id | label=1
+673/1250 | QA0024 | id | label=1
+674/1250 | QA0024 | id | label=0
+675/1250 | QA0025 | id | label=1
+676/1250 | QA0025 | id | label=0
+677/1250 | QA0026 | id | label=1
+678/1250 | QA0027 | id | label=1
+679/1250 | QA0027 | id | label=0
+680/1250 | QA0028 | id | label=1
+681/1250 | QA0029 | id | label=1
+682/1250 | QA0030 | id | label=1
+683/1250 | QA0030 | id | label=1
+684/1250 | QA0030 | id | label=1
+685/1250 | QA0030 | id | label=0
+686/1250 | QA0031 | id | label=1
+687/1250 | QA0031 | id | label=1
+688/1250 | QA0031 | id | label=1
+689/1250 | QA0031 | id | label=1
+690/1250 | QA0032 | id | label=1
+691/1250 | QA0032 | id | label=1
+692/1250 | QA0033 | id | label=0
+693/1250 | QA0034 | id | label=1
+694/1250 | QA0035 | id | label=0
+695/1250 | QA0036 | id | label=1
+696/1250 | QA0037 | id | label=1
+697/1250 | QA0038 | id | label=1
+698/1250 | QA0038 | id | label=1
+699/1250 | QA0039 | id | label=0
+700/1250 | QA0040 | id | label=1
+701/1250 | QA0041 | id | label=1
+702/1250 | QA0041 | id | label=0
+703/1250 | QA0042 | id | label=1
+704/1250 | QA0042 | id | label=0
+705/1250 | QA0042 | id | label=0
+706/1250 | QA0042 | id | label=0
+707/1250 | QA0042 | id | label=0
+708/1250 | QA0042 | id | label=0
+709/1250 | QA0043 | id | label=1
+710/1250 | QA0043 | id | label=1
+711/1250 | QA0044 | id | label=1
+712/1250 | QA0044 | id | label=1
+713/1250 | QA0045 | id | label=1
+714/1250 | QA0046 | id | label=1
+715/1250 | QA0046 | id | label=1
+716/1250 | QA0046 | id | label=1
+717/1250 | QA0047 | id | label=1
+718/1250 | QA0048 | id | label=1
+719/1250 | QA0049 | id | label=1
+720/1250 | QA0049 | id | label=1
+721/1250 | QA0050 | id | label=1
+722/1250 | QA0051 | id | label=0
+723/1250 | QA0052 | id | label=0
+724/1250 | QA0052 | id | label=0
+725/1250 | QA0052 | id | label=1
+726/1250 | QA0052 | id | label=1
+727/1250 | QA0052 | id | label=1
+728/1250 | QA0052 | id | label=1
+729/1250 | QA0052 | id | label=1
+730/1250 | QA0052 | id | label=0
+731/1250 | QA0053 | id | label=1
+732/1250 | QA0054 | id | label=0
+733/1250 | QA0055 | id | label=1
+734/1250 | QA0056 | id | label=1
+735/1250 | QA0056 | id | label=0
+736/1250 | QA0057 | id | label=0
+737/1250 | QA0057 | id | label=0
+738/1250 | QA0057 | id | label=0
+739/1250 | QA0057 | id | label=1
+740/1250 | QA0057 | id | label=1
+741/1250 | QA0057 | id | label=0
+742/1250 | QA0058 | id | label=1
+743/1250 | QA0058 | id | label=1
+744/1250 | QA0059 | id | label=1
+745/1250 | QA0059 | id | label=1
+746/1250 | QA0060 | id | label=0
+747/1250 | QA0061 | id | label=1
+748/1250 | QA0062 | id | label=1
+749/1250 | QA0063 | id | label=1
+750/1250 | QA0064 | id | label=1
+751/1250 | QA0064 | id | label=1
+752/1250 | QA0064 | id | label=0
+753/1250 | QA0065 | id | label=1
+754/1250 | QA0065 | id | label=1
+755/1250 | QA0066 | id | label=1
+756/1250 | QA0066 | id | label=1
+757/1250 | QA0067 | id | label=1
+758/1250 | QA0067 | id | label=0
+759/1250 | QA0067 | id | label=0
+760/1250 | QA0067 | id | label=1
+761/1250 | QA0067 | id | label=1
+762/1250 | QA0067 | id | label=1
+763/1250 | QA0067 | id | label=1
+764/1250 | QA0067 | id | label=1
+765/1250 | QA0067 | id | label=1
+766/1250 | QA0067 | id | label=0
+767/1250 | QA0067 | id | label=1
+768/1250 | QA0067 | id | label=1
+769/1250 | QA0068 | id | label=1
+770/1250 | QA0069 | id | label=1
+771/1250 | QA0070 | id | label=1
+772/1250 | QA0071 | id | label=1
+773/1250 | QA0072 | id | label=1
+774/1250 | QA0073 | id | label=1
+775/1250 | QA0074 | id | label=1
+776/1250 | QA0075 | id | label=0
+777/1250 | QA0076 | id | label=1
+778/1250 | QA0077 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+779/1250 | QA0077 | id | label=1
+780/1250 | QA0077 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+781/1250 | QA0077 | id | label=1
+782/1250 | QA0077 | id | label=0
+783/1250 | QA0077 | id | label=0
+784/1250 | QA0077 | id | label=1
+785/1250 | QA0077 | id | label=1
+786/1250 | QA0077 | id | label=1
+787/1250 | QA0077 | id | label=1
+788/1250 | QA0078 | id | label=1
+789/1250 | QA0078 | id | label=1
+790/1250 | QA0078 | id | label=1
+791/1250 | QA0079 | id | label=1
+792/1250 | QA0079 | id | label=1
+793/1250 | QA0079 | id | label=0
+794/1250 | QA0079 | id | label=0
+795/1250 | QA0079 | id | label=0
+796/1250 | QA0079 | id | label=1
+797/1250 | QA0079 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+798/1250 | QA0079 | id | label=1
+799/1250 | QA0079 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+800/1250 | QA0079 | id | label=1
+801/1250 | QA0079 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+802/1250 | QA0080 | id | label=1
+803/1250 | QA0081 | id | label=1
+804/1250 | QA0082 | id | label=1
+805/1250 | QA0082 | id | label=1
+806/1250 | QA0082 | id | label=1
+807/1250 | QA0082 | id | label=1
+808/1250 | QA0083 | id | label=1
+809/1250 | QA0084 | id | label=1
+810/1250 | QA0085 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+811/1250 | QA0086 | id | label=1
+812/1250 | QA0087 | id | label=1
+813/1250 | QA0087 | id | label=1
+814/1250 | QA0087 | id | label=0
+815/1250 | QA0088 | id | label=1
+816/1250 | QA0088 | id | label=0
+817/1250 | QA0089 | id | label=1
+818/1250 | QA0090 | id | label=1
+819/1250 | QA0090 | id | label=1
+820/1250 | QA0090 | id | label=1
+821/1250 | QA0091 | id | label=1
+822/1250 | QA0091 | id | label=1
+823/1250 | QA0091 | id | label=1
+824/1250 | QA0092 | id | label=1
+825/1250 | QA0093 | id | label=0
+826/1250 | QA0094 | id | label=1
+827/1250 | QA0095 | id | label=1
+828/1250 | QA0095 | id | label=0
+829/1250 | QA0096 | id | label=1
+830/1250 | QA0097 | id | label=1
+831/1250 | QA0097 | id | label=1
+832/1250 | QA0098 | id | label=0
+833/1250 | QA0099 | id | label=1
+834/1250 | QA0099 | id | label=1
+835/1250 | QA0099 | id | label=1
+836/1250 | QA0099 | id | label=0
+837/1250 | QA0100 | id | label=1
+838/1250 | QA0100 | id | label=0
+839/1250 | QA0101 | id | label=1
+840/1250 | QA0101 | id | label=1
+841/1250 | QA0102 | id | label=1
+842/1250 | QA0103 | id | label=1
+843/1250 | QA0103 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+844/1250 | QA0104 | id | label=1
+845/1250 | QA0105 | id | label=1
+846/1250 | QA0105 | id | label=1
+847/1250 | QA0106 | id | label=1
+848/1250 | QA0106 | id | label=1
+849/1250 | QA0106 | id | label=1
+850/1250 | QA0106 | id | label=1
+851/1250 | QA0106 | id | label=1
+852/1250 | QA0106 | id | label=1
+853/1250 | QA0106 | id | label=1
+854/1250 | QA0106 | id | label=1
+855/1250 | QA0106 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+856/1250 | QA0107 | id | label=1
+857/1250 | QA0108 | id | label=1
+858/1250 | QA0108 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+859/1250 | QA0109 | id | label=1
+860/1250 | QA0109 | id | label=0
+861/1250 | QA0110 | id | label=0
+862/1250 | QA0111 | id | label=0
+863/1250 | QA0112 | id | label=0
+864/1250 | QA0113 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+865/1250 | QA0114 | id | label=0
+866/1250 | QA0115 | id | label=1
+867/1250 | QA0116 | id | label=1
+868/1250 | QA0116 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+869/1250 | QA0116 | id | label=0
+870/1250 | QA0116 | id | label=0
+871/1250 | QA0116 | id | label=1
+872/1250 | QA0116 | id | label=1
+873/1250 | QA0116 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+874/1250 | QA0116 | id | label=1
+875/1250 | QA0116 | id | label=1
+876/1250 | QA0116 | id | label=1
+877/1250 | QA0116 | id | label=0
+878/1250 | QA0116 | id | label=0
+879/1250 | QA0116 | id | label=0
+880/1250 | QA0116 | id | label=1
+881/1250 | QA0116 | id | label=1
+882/1250 | QA0116 | id | label=1
+883/1250 | QA0116 | id | label=1
+884/1250 | QA0116 | id | label=1
+885/1250 | QA0116 | id | label=1
+886/1250 | QA0116 | id | label=1
+887/1250 | QA0116 | id | label=1
+888/1250 | QA0116 | id | label=1
+889/1250 | QA0116 | id | label=1
+890/1250 | QA0116 | id | label=1
+891/1250 | QA0117 | id | label=0
+892/1250 | QA0118 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+893/1250 | QA0119 | id | label=1
+894/1250 | QA0119 | id | label=1
+895/1250 | QA0119 | id | label=1
+896/1250 | QA0120 | id | label=1
+897/1250 | QA0121 | id | label=1
+898/1250 | QA0121 | id | label=1
+899/1250 | QA0121 | id | label=0
+900/1250 | QA0122 | id | label=1
+901/1250 | QA0122 | id | label=1
+902/1250 | QA0123 | id | label=1
+903/1250 | QA0123 | id | label=1
+904/1250 | QA0123 | id | label=1
+905/1250 | QA0123 | id | label=0
+906/1250 | QA0124 | id | label=1
+907/1250 | QA0125 | id | label=1
+908/1250 | QA0126 | id | label=1
+909/1250 | QA0127 | id | label=1
+910/1250 | QA0127 | id | label=1
+911/1250 | QA0127 | id | label=1
+912/1250 | QA0128 | id | label=1
+913/1250 | QA0128 | id | label=0
+914/1250 | QA0129 | id | label=1
+915/1250 | QA0130 | id | label=1
+916/1250 | QA0131 | id | label=1
+917/1250 | QA0131 | id | label=0
+918/1250 | QA0132 | id | label=1
+919/1250 | QA0133 | id | label=1
+920/1250 | QA0134 | id | label=1
+921/1250 | QA0134 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+922/1250 | QA0134 | id | label=1
+923/1250 | QA0134 | id | label=1
+924/1250 | QA0134 | id | label=1
+925/1250 | QA0134 | id | label=1
+926/1250 | QA0134 | id | label=0
+927/1250 | QA0134 | id | label=0
+928/1250 | QA0134 | id | label=0
+929/1250 | QA0134 | id | label=0
+930/1250 | QA0134 | id | label=0
+931/1250 | QA0134 | id | label=0
+932/1250 | QA0134 | id | label=1
+933/1250 | QA0134 | id | label=1
+934/1250 | QA0134 | id | label=1
+935/1250 | QA0135 | id | label=0
+936/1250 | QA0136 | id | label=1
+937/1250 | QA0136 | id | label=1
+938/1250 | QA0137 | id | label=1
+939/1250 | QA0138 | id | label=1
+940/1250 | QA0138 | id | label=0
+941/1250 | QA0139 | id | label=1
+942/1250 | QA0139 | id | label=0
+943/1250 | QA0140 | id | label=1
+944/1250 | QA0141 | id | label=1
+945/1250 | QA0142 | id | label=1
+946/1250 | QA0142 | id | label=1
+
+Berhenti pada baris 947: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h2m52.646533312s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64972s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 946
+Label relevan (1): 734
+Label tidak relevan (0): 212
+Belum dianotasi: 304
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 946
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+947/1250 | QA0142 | id | label=1
+
+Berhenti pada baris 948: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h2m25.620890037s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64945s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 947
+Label relevan (1): 735
+Label tidak relevan (0): 212
+Belum dianotasi: 303
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 947
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+948/1250 | QA0142 | id | label=1
+949/1250 | QA0142 | id | label=0
+950/1250 | QA0142 | id | label=0
+951/1250 | QA0142 | id | label=0
+
+Berhenti pada baris 952: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h1m12.495634187s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64872s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 951
+Label relevan (1): 736
+Label tidak relevan (0): 215
+Belum dianotasi: 299
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 951
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+952/1250 | QA0142 | id | label=1
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h56.888697172s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64856s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h42.219564479s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64842s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17h59m51.244887522s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64791s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17h59m48.409086486s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64788s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17h59m45.802551534s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64785s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17h55m23.13165055s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '64523s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 8h8m7.938434415s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '29287s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 8h8m4.367956486s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '29284s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 8h6m53.083702049s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '29213s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 8h5m11.262139807s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '29111s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 7h58m12.22721243s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '28692s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h20m40.107064762s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '8440s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 59m28.532875479s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '3568s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9m13.215712261s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '553s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+
+Berhenti pada baris 953: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 9m3.454191978s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '543s'}]}}
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 952
+Label relevan (1): 737
+Label tidak relevan (0): 215
+Belum dianotasi: 298
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv
+===== EXP-14C: ANOTASI GEMINI =====
+Model: gemini-3.1-flash-lite
+Total data: 1250
+Target: 1250
+Sudah tersimpan: 952
+Checkpoint: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_gemini_checkpoint.jsonl
+953/1250 | QA0143 | id | label=1
+954/1250 | QA0144 | id | label=1
+955/1250 | QA0144 | id | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+956/1250 | QA0145 | id | label=1
+957/1250 | QA0145 | id | label=1
+958/1250 | QA0145 | id | label=1
+959/1250 | QA0145 | id | label=1
+960/1250 | QA0145 | id | label=0
+961/1250 | QA0146 | id | label=1
+962/1250 | QA0147 | id | label=1
+963/1250 | QA0148 | id | label=1
+964/1250 | QA0148 | id | label=1
+965/1250 | QA0149 | id | label=1
+966/1250 | QA0149 | id | label=1
+967/1250 | QA0149 | id | label=1
+968/1250 | QA0150 | id | label=1
+969/1250 | QA0151 | id | label=1
+970/1250 | QA0151 | id | label=1
+971/1250 | QA0152 | id | label=1
+972/1250 | QA0153 | id | label=1
+973/1250 | QA0154 | id | label=1
+974/1250 | QA0155 | id | label=1
+975/1250 | QA0156 | id | label=0
+976/1250 | QA0157 | id | label=0
+977/1250 | QA0158 | id | label=1
+978/1250 | QA0158 | id | label=1
+979/1250 | QA0158 | id | label=0
+980/1250 | QA0159 | id | label=1
+981/1250 | QA0160 | id | label=1
+982/1250 | QA0161 | id | label=1
+983/1250 | QA0161 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+984/1250 | QA0161 | id | label=0
+985/1250 | QA0162 | id | label=1
+986/1250 | QA0162 | id | label=1
+987/1250 | QA0163 | id | label=1
+988/1250 | QA0164 | id | label=1
+989/1250 | QA0165 | id | label=1
+990/1250 | QA0165 | id | label=1
+991/1250 | QA0166 | id | label=1
+992/1250 | QA0167 | id | label=1
+993/1250 | QA0167 | id | label=1
+994/1250 | QA0167 | id | label=1
+995/1250 | QA0167 | id | label=1
+996/1250 | QA0167 | id | label=1
+997/1250 | QA0167 | id | label=1
+998/1250 | QA0168 | id | label=1
+999/1250 | QA0169 | id | label=1
+1000/1250 | QA0170 | id | label=1
+1001/1250 | QA0171 | id | label=1
+1002/1250 | QA0171 | id | label=1
+1003/1250 | QA0171 | id | label=0
+1004/1250 | QA0172 | id | label=0
+1005/1250 | QA0172 | id | label=0
+1006/1250 | QA0173 | id | label=1
+1007/1250 | QA0174 | id | label=1
+1008/1250 | QA0174 | id | label=1
+1009/1250 | QA0174 | id | label=1
+1010/1250 | QA0174 | id | label=1
+1011/1250 | QA0175 | id | label=1
+1012/1250 | QA0176 | id | label=1
+1013/1250 | QA0176 | id | label=1
+1014/1250 | QA0177 | id | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1015/1250 | QA0177 | id | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1016/1250 | QA0177 | id | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1017/1250 | QA0177 | id | label=0
+1018/1250 | QA0177 | id | label=0
+1019/1250 | QA0177 | id | label=1
+1020/1250 | QA0177 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1021/1250 | QA0178 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1022/1250 | QA0178 | id | label=1
+1023/1250 | QA0179 | id | label=0
+1024/1250 | QA0179 | id | label=0
+1025/1250 | QA0180 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+1026/1250 | QA0180 | id | label=0
+1027/1250 | QA0180 | id | label=0
+1028/1250 | QA0180 | id | label=0
+1029/1250 | QA0180 | id | label=1
+1030/1250 | QA0180 | id | label=1
+1031/1250 | QA0180 | id | label=1
+1032/1250 | QA0180 | id | label=1
+1033/1250 | QA0180 | id | label=1
+1034/1250 | QA0180 | id | label=1
+1035/1250 | QA0180 | id | label=0
+1036/1250 | QA0180 | id | label=1
+1037/1250 | QA0180 | id | label=0
+1038/1250 | QA0180 | id | label=0
+1039/1250 | QA0180 | id | label=1
+1040/1250 | QA0180 | id | label=1
+1041/1250 | QA0180 | id | label=1
+1042/1250 | QA0181 | id | label=1
+1043/1250 | QA0182 | id | label=1
+1044/1250 | QA0183 | id | label=1
+1045/1250 | QA0184 | id | label=1
+1046/1250 | QA0184 | id | label=0
+1047/1250 | QA0185 | id | label=1
+1048/1250 | QA0185 | id | label=1
+1049/1250 | QA0186 | id | label=1
+1050/1250 | QA0187 | id | label=1
+1051/1250 | QA0188 | id | label=1
+1052/1250 | QA0189 | id | label=1
+1053/1250 | QA0189 | id | label=1
+1054/1250 | QA0189 | id | label=1
+1055/1250 | QA0190 | id | label=1
+1056/1250 | QA0190 | id | label=0
+1057/1250 | QA0191 | id | label=1
+1058/1250 | QA0192 | id | label=1
+1059/1250 | QA0192 | id | label=1
+1060/1250 | QA0193 | id | label=0
+1061/1250 | QA0193 | id | label=0
+1062/1250 | QA0194 | id | label=1
+1063/1250 | QA0194 | id | label=1
+1064/1250 | QA0194 | id | label=1
+1065/1250 | QA0195 | id | label=0
+1066/1250 | QA0195 | id | label=0
+1067/1250 | QA0196 | id | label=0
+1068/1250 | QA0197 | id | label=0
+1069/1250 | QA0198 | id | label=1
+1070/1250 | QA0199 | id | label=1
+1071/1250 | QA0200 | id | label=0
+1072/1250 | QA0201 | id | label=1
+1073/1250 | QA0201 | id | label=1
+1074/1250 | QA0202 | id | label=1
+1075/1250 | QA0203 | id | label=1
+1076/1250 | QA0204 | id | label=1
+1077/1250 | QA0205 | id | label=1
+1078/1250 | QA0206 | id | label=1
+1079/1250 | QA0206 | id | label=1
+1080/1250 | QA0207 | id | label=1
+1081/1250 | QA0208 | id | label=1
+1082/1250 | QA0209 | id | label=1
+1083/1250 | QA0210 | id | label=0
+1084/1250 | QA0211 | id | label=1
+1085/1250 | QA0211 | id | label=1
+1086/1250 | QA0211 | id | label=1
+1087/1250 | QA0212 | id | label=1
+1088/1250 | QA0213 | id | label=1
+1089/1250 | QA0213 | id | label=1
+1090/1250 | QA0213 | id | label=0
+1091/1250 | QA0214 | id | label=0
+1092/1250 | QA0215 | id | label=0
+1093/1250 | QA0216 | id | label=1
+1094/1250 | QA0216 | id | label=0
+1095/1250 | QA0216 | id | label=0
+1096/1250 | QA0217 | id | label=1
+1097/1250 | QA0217 | id | label=0
+1098/1250 | QA0218 | id | label=1
+1099/1250 | QA0218 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1100/1250 | QA0218 | id | label=0
+1101/1250 | QA0218 | id | label=1
+1102/1250 | QA0218 | id | label=1
+1103/1250 | QA0218 | id | label=0
+1104/1250 | QA0218 | id | label=1
+1105/1250 | QA0218 | id | label=1
+1106/1250 | QA0219 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1107/1250 | QA0220 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1108/1250 | QA0221 | id | label=1
+1109/1250 | QA0222 | id | label=1
+1110/1250 | QA0222 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+Server sementara bermasalah. Retry 2/3 dalam 10.0 detik...
+1111/1250 | QA0223 | id | label=1
+1112/1250 | QA0223 | id | label=1
+1113/1250 | QA0223 | id | label=1
+1114/1250 | QA0223 | id | label=0
+1115/1250 | QA0224 | id | label=1
+1116/1250 | QA0225 | id | label=1
+1117/1250 | QA0226 | id | label=1
+1118/1250 | QA0227 | id | label=1
+1119/1250 | QA0227 | id | label=1
+1120/1250 | QA0228 | id | label=1
+1121/1250 | QA0229 | id | label=1
+1122/1250 | QA0229 | id | label=1
+1123/1250 | QA0229 | id | label=1
+1124/1250 | QA0229 | id | label=0
+1125/1250 | QA0230 | id | label=1
+1126/1250 | QA0230 | id | label=1
+1127/1250 | QA0230 | id | label=1
+1128/1250 | QA0231 | id | label=1
+1129/1250 | QA0232 | id | label=1
+1130/1250 | QA0232 | id | label=1
+1131/1250 | QA0233 | id | label=1
+1132/1250 | QA0234 | id | label=0
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1133/1250 | QA0235 | id | label=1
+1134/1250 | QA0236 | id | label=1
+1135/1250 | QA0236 | id | label=1
+1136/1250 | QA0237 | id | label=1
+1137/1250 | QA0237 | id | label=1
+1138/1250 | QA0237 | id | label=1
+1139/1250 | QA0237 | id | label=0
+1140/1250 | QA0238 | id | label=1
+1141/1250 | QA0238 | id | label=1
+1142/1250 | QA0239 | id | label=1
+1143/1250 | QA0240 | id | label=1
+1144/1250 | QA0240 | id | label=0
+1145/1250 | QA0241 | id | label=1
+1146/1250 | QA0241 | id | label=0
+1147/1250 | QA0242 | id | label=1
+1148/1250 | QA0243 | id | label=1
+1149/1250 | QA0243 | id | label=0
+1150/1250 | QA0244 | id | label=1
+1151/1250 | QA0244 | id | label=1
+1152/1250 | QA0245 | id | label=1
+1153/1250 | QA0245 | id | label=1
+1154/1250 | QA0246 | id | label=1
+1155/1250 | QA0246 | id | label=1
+1156/1250 | QA0246 | id | label=1
+1157/1250 | QA0247 | id | label=1
+1158/1250 | QA0248 | id | label=0
+1159/1250 | QA0249 | id | label=1
+1160/1250 | QA0249 | id | label=1
+1161/1250 | QA0249 | id | label=0
+1162/1250 | QA0250 | id | label=1
+1163/1250 | QA0250 | id | label=0
+1164/1250 | QA0250 | id | label=0
+1165/1250 | QA0251 | id | label=1
+1166/1250 | QA0252 | id | label=1
+1167/1250 | QA0253 | id | label=1
+1168/1250 | QA0253 | id | label=1
+1169/1250 | QA0254 | id | label=1
+1170/1250 | QA0254 | id | label=0
+1171/1250 | QA0255 | id | label=1
+1172/1250 | QA0256 | id | label=1
+1173/1250 | QA0257 | id | label=1
+1174/1250 | QA0257 | id | label=1
+1175/1250 | QA0257 | id | label=1
+1176/1250 | QA0257 | id | label=1
+1177/1250 | QA0258 | id | label=1
+1178/1250 | QA0258 | id | label=1
+1179/1250 | QA0258 | id | label=1
+1180/1250 | QA0258 | id | label=1
+1181/1250 | QA0259 | id | label=0
+1182/1250 | QA0260 | id | label=1
+1183/1250 | QA0260 | id | label=1
+1184/1250 | QA0261 | id | label=1
+1185/1250 | QA0262 | id | label=1
+1186/1250 | QA0263 | id | label=1
+1187/1250 | QA0264 | id | label=0
+1188/1250 | QA0265 | id | label=1
+1189/1250 | QA0265 | id | label=0
+1190/1250 | QA0266 | id | label=1
+1191/1250 | QA0266 | id | label=0
+1192/1250 | QA0267 | id | label=1
+1193/1250 | QA0268 | id | label=1
+1194/1250 | QA0269 | id | label=1
+1195/1250 | QA0270 | id | label=1
+1196/1250 | QA0270 | id | label=1
+1197/1250 | QA0270 | id | label=1
+1198/1250 | QA0270 | id | label=1
+1199/1250 | QA0270 | id | label=1
+1200/1250 | QA0270 | id | label=1
+1201/1250 | QA0271 | id | label=1
+1202/1250 | QA0272 | id | label=1
+1203/1250 | QA0273 | id | label=1
+1204/1250 | QA0274 | id | label=1
+1205/1250 | QA0275 | id | label=1
+1206/1250 | QA0276 | id | label=1
+1207/1250 | QA0276 | id | label=1
+1208/1250 | QA0276 | id | label=1
+1209/1250 | QA0276 | id | label=0
+1210/1250 | QA0277 | id | label=0
+1211/1250 | QA0278 | id | label=0
+1212/1250 | QA0278 | id | label=1
+1213/1250 | QA0278 | id | label=0
+1214/1250 | QA0278 | id | label=0
+1215/1250 | QA0279 | id | label=1
+1216/1250 | QA0279 | id | label=1
+1217/1250 | QA0279 | id | label=0
+1218/1250 | QA0279 | id | label=1
+1219/1250 | QA0279 | id | label=1
+1220/1250 | QA0279 | id | label=0
+1221/1250 | QA0280 | id | label=1
+1222/1250 | QA0280 | id | label=1
+1223/1250 | QA0280 | id | label=1
+1224/1250 | QA0281 | id | label=1
+1225/1250 | QA0282 | id | label=1
+1226/1250 | QA0283 | id | label=1
+1227/1250 | QA0283 | id | label=0
+1228/1250 | QA0284 | id | label=1
+1229/1250 | QA0285 | id | label=1
+1230/1250 | QA0286 | id | label=1
+1231/1250 | QA0286 | id | label=0
+1232/1250 | QA0287 | id | label=0
+1233/1250 | QA0288 | id | label=1
+1234/1250 | QA0289 | id | label=0
+1235/1250 | QA0290 | id | label=1
+1236/1250 | QA0290 | id | label=1
+1237/1250 | QA0290 | id | label=1
+1238/1250 | QA0290 | id | label=1
+1239/1250 | QA0291 | id | label=1
+Server sementara bermasalah. Retry 1/3 dalam 5.6 detik...
+1240/1250 | QA0292 | id | label=1
+1241/1250 | QA0292 | id | label=1
+1242/1250 | QA0293 | id | label=1
+1243/1250 | QA0294 | id | label=1
+1244/1250 | QA0295 | id | label=1
+1245/1250 | QA0296 | id | label=1
+1246/1250 | QA0297 | id | label=0
+1247/1250 | QA0298 | id | label=1
+1248/1250 | QA0299 | id | label=1
+1249/1250 | QA0299 | id | label=1
+1250/1250 | QA0300 | id | label=1
+
+===== HASIL ANOTASI GEMINI =====
+Total data: 1250
+Berhasil dianotasi: 1250
+Label relevan (1): 967
+Label tidak relevan (0): 283
+Belum dianotasi: 0
+Output: /home/nandini/skripsi_kedua/data/bilingual/ground_truth_auto_gemini.csv

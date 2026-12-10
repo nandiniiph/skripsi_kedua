@@ -1,0 +1,92 @@
+===== EXP-13B: HYBRID RRF + BGE =====
+GPU: NVIDIA GeForce RTX 2060
+
+Memuat E5...
+
+Memuat BGE-reranker...
+
+=================================================================
+BAHASA: EN
+PERTANYAAN: What are the treatments for Spondylothoracic dysostosis ?
+
+===== BM25 TOP-3 =====
+1 MEDQ002939_C0001 Spondylothoracic dysostosis
+2 MEDQ002941_C0001 Spondylothoracic dysostosis
+3 MEDQ002940_C0001 Spondylothoracic dysostosis
+
+===== E5 TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+2 MEDQ002938_C0001 Spondylothoracic dysostosis
+3 MEDQ011740_C0001 spondylothoracic dysostosis
+
+===== RRF TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+2 MEDQ002939_C0001 Spondylothoracic dysostosis
+3 MEDQ002938_C0001 Spondylothoracic dysostosis
+
+===== BGE RERANKED TOP-10 =====
+1 MEDQ002941_C0001 score: 7.7461 Spondylothoracic dysostosis
+2 MEDQ002938_C0001 score: 5.9297 Spondylothoracic dysostosis
+3 MEDQ011740_C0001 score: 2.1699 spondylothoracic dysostosis
+4 MEDQ002939_C0001 score: -0.0317 Spondylothoracic dysostosis
+5 MEDQ011736_C0001 score: -0.0598 spondylothoracic dysostosis
+6 MEDQ011736_C0002 score: -1.1641 spondylothoracic dysostosis
+7 MEDQ011737_C0001 score: -1.5898 spondylothoracic dysostosis
+8 MEDQ003178_C0001 score: -2.5684 Spondylocostal dysostosis 2
+9 MEDQ003425_C0001 score: -2.5762 Spondylocostal dysostosis 1
+10 MEDQ002940_C0001 score: -2.7207 Spondylothoracic dysostosis
+
+===== EVIDENCE TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+What treatment is available for spondylothoracic dysostosis? Many infants born with spondylothoracic dysostosis have difficulty breathing due to their small, malformed chests, and therefore are prone 
+2 MEDQ002938_C0001 Spondylothoracic dysostosis
+Spondylothoracic dysostosis is a rare condition that affects the bones of the spine and the ribs. Signs and symptoms are generally present at birth and may include short-trunk dwarfism (a short body w
+3 MEDQ011740_C0001 spondylothoracic dysostosis
+These resources address the diagnosis or management of spondylothoracic dysostosis: - Cleveland Clinic: Spine X-ray - Gene Review: Gene Review: Spondylocostal Dysostosis, Autosomal Recessive These res
+
+=================================================================
+BAHASA: ID
+PERTANYAAN: Apa pengobatan untuk disostosis spondylothoracic ?
+
+===== BM25 TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+2 MEDQ002940_C0001 Spondylothoracic dysostosis
+3 MEDQ002939_C0001 Spondylothoracic dysostosis
+
+===== E5 TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+2 MEDQ002938_C0001 Spondylothoracic dysostosis
+3 MEDQ011740_C0001 spondylothoracic dysostosis
+
+===== RRF TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+2 MEDQ002940_C0001 Spondylothoracic dysostosis
+3 MEDQ002938_C0001 Spondylothoracic dysostosis
+
+===== BGE RERANKED TOP-10 =====
+1 MEDQ002941_C0001 score: 6.3047 Spondylothoracic dysostosis
+2 MEDQ002938_C0001 score: 4.0039 Spondylothoracic dysostosis
+3 MEDQ011740_C0001 score: 1.2266 spondylothoracic dysostosis
+4 MEDQ011736_C0001 score: 0.8696 spondylothoracic dysostosis
+5 MEDQ002939_C0001 score: 0.3738 Spondylothoracic dysostosis
+6 MEDQ014971_C0002 score: -0.9712 spondylocostal dysostosis
+7 MEDQ002940_C0001 score: -2.6738 Spondylothoracic dysostosis
+8 MEDQ003426_C0001 score: -3.4785 Spondylocostal dysostosis 1
+9 MEDQ007427_C0001 score: -3.4902 Spondylocostal dysostosis 4
+10 MEDQ003179_C0001 score: -3.5117 Spondylocostal dysostosis 2
+
+===== EVIDENCE TOP-3 =====
+1 MEDQ002941_C0001 Spondylothoracic dysostosis
+Apa pengobatan yang tersedia untuk disostosis spondylothoracic? Banyak bayi yang lahir dengan disostosis spondylothoracic memiliki kesulitan bernapas karena dada mereka yang kecil dan cacat, dan oleh 
+2 MEDQ002938_C0001 Spondylothoracic dysostosis
+Spondylothoracic dysostosis adalah kondisi langka yang mempengaruhi tulang belakang dan tulang rusuk. Tanda-tanda dan gejala umumnya hadir pada saat lahir dan dapat mencakup kerdil batang pendek (bada
+3 MEDQ011740_C0001 spondylothoracic dysostosis
+Sumber daya ini membahas diagnosis atau pengelolaan disostosis spondylothoracic: - Cleveland Clinic: Spine X-ray - Gene Review: Gene Review: Spondylocostal Dysostosis, Autosomal Recessive Sumber daya 
+
+===== HASIL EXP-13B =====
+BM25: BERJALAN
+E5: BERJALAN
+RRF k=60: BERJALAN
+BGE-reranker: BERJALAN
+Evidence Top-3: BERJALAN
+STATUS: SELESAI

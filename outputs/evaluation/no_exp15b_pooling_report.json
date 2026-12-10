@@ -1,0 +1,24 @@
+{
+  "experiment": "EXP-15B",
+  "device": "cuda",
+  "qa_pairs": 300,
+  "bilingual_queries": 600,
+  "top_k": 50,
+  "rrf_k": 60,
+  "rerank_k": 10,
+  "pool_k": 5,
+  "methods": [
+    "BM25",
+    "E5",
+    "HYBRID_RRF_BGE"
+  ],
+  "retrieval_queries_per_method": {
+    "BM25": 600,
+    "E5": 600,
+    "HYBRID_RRF_BGE": 600
+  },
+  "unique_candidates_top50": 50640,
+  "unique_candidates_top5_pool": 5265,
+  "new_candidates_to_annotate": 4626,
+  "elapsed_minutes": 2.01
+}

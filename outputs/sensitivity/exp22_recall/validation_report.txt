@@ -1,0 +1,14 @@
+EXP-22: EXTENDED RECALL VALIDATION
+=================================================================
+Total records: 1800
+Evaluated records: 1593
+No positive label: 207
+Baseline checks: 5400
+Baseline mismatch: 0
+Positive count mismatch: 0
+Evaluation status mismatch: 0
+Recall range violations: 0
+Recall monotonicity violations: 0
+Duplicate records: 0
+
+STATUS: PASSED

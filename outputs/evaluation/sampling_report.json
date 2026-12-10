@@ -1,0 +1,19 @@
+{
+  "population": 16359,
+  "sample_size": 300,
+  "reserve_size": 16059,
+  "seed": 42,
+  "sampling_method": "simple_random_sampling",
+  "source_distribution": {
+    "GARD": 94,
+    "GHR": 98,
+    "MPlusHealthTopics": 21,
+    "NIDDK": 20,
+    "NHLBI": 12,
+    "NINDS": 14,
+    "NIHSeniorHealth": 14,
+    "CDC": 6,
+    "CancerGov": 21
+  },
+  "input_sha256": "bc41853967e9be8b5328957f118bebf7a5e58e72276e0a353e6ece7a2e844f56"
+}

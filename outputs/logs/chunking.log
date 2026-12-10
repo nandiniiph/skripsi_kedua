@@ -1,0 +1,30 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+===== CHUNKING MEDQUAD =====
+Memuat tokenizer E5...
+Jumlah dokumen: 16359
+Token indices sequence length is longer than the specified maximum sequence length for this model (1334 > 512). Running this sequence through the model will result in indexing errors
+Diproses: 2000 dokumen
+Diproses: 4000 dokumen
+Diproses: 6000 dokumen
+Diproses: 8000 dokumen
+Diproses: 10000 dokumen
+Diproses: 12000 dokumen
+Diproses: 14000 dokumen
+Diproses: 16000 dokumen
+
+===== HASIL CHUNKING =====
+model: intfloat/multilingual-e5-base
+chunk_size: 256
+overlap: 64
+content_tokens_target: 248
+documents: 16359
+chunks: 31042
+multi_chunk_documents: 6958
+min_tokens: 6
+max_tokens: 253
+avg_tokens: 193.09
+input_sha256: bc41853967e9be8b5328957f118bebf7a5e58e72276e0a353e6ece7a2e844f56
+
+Output: /home/nandini/skripsi_kedua/data/chunks/chunks_en.csv
+Laporan: /home/nandini/skripsi_kedua/outputs/evaluation/chunking_report.json
+STATUS: LULUS

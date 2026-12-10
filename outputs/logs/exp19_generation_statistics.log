@@ -1,0 +1,133 @@
+===== EXP-19: STATISTIK GENERATIF =====
+Total jawaban: 1800
+
+===== CAKUPAN =====
+Seluruh jawaban: 1800
+Jawaban sensitivitas: 1704
+
+===== HASIL UTAMA =====
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: rouge_l_f1
+Perbandingan: BM25 vs E5
+Jumlah pasangan: 300
+Selisih rata-rata: 0.03294
+p-value: 1.2884572e-05
+p-value Holm: 2.5769144e-05
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: rouge_l_f1
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: 0.050606
+p-value: 3.3534812e-09
+p-value Holm: 1.0060444e-08
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: rouge_l_f1
+Perbandingan: E5 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: 0.017666
+p-value: 0.0072564624
+p-value Holm: 0.0072564624
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: bertscore_f1
+Perbandingan: BM25 vs E5
+Jumlah pasangan: 300
+Selisih rata-rata: 0.012211
+p-value: 0.0009342006
+p-value Holm: 0.0018684012
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: bertscore_f1
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: 0.017381
+p-value: 1.8427239e-06
+p-value Holm: 5.5281717e-06
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: EN
+Metrik: bertscore_f1
+Perbandingan: E5 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: 0.00517
+p-value: 0.15223035
+p-value Holm: 0.15223035
+Keputusan: TIDAK SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: rouge_l_f1
+Perbandingan: BM25 vs E5
+Jumlah pasangan: 300
+Selisih rata-rata: 0.04554
+p-value: 2.0725716e-07
+p-value Holm: 4.1548198e-07
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: rouge_l_f1
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: 0.044341
+p-value: 1.3849399e-07
+p-value Holm: 4.1548198e-07
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: rouge_l_f1
+Perbandingan: E5 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: -0.001198
+p-value: 0.99142406
+p-value Holm: 0.99142406
+Keputusan: TIDAK SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: bertscore_f1
+Perbandingan: BM25 vs E5
+Jumlah pasangan: 300
+Selisih rata-rata: 0.016884
+p-value: 3.2031532e-07
+p-value Holm: 9.6094595e-07
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: bertscore_f1
+Perbandingan: BM25 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: 0.015776
+p-value: 7.5616843e-06
+p-value Holm: 1.5123369e-05
+Keputusan: SIGNIFIKAN
+
+------------------------------------------------------------
+Bahasa: ID
+Metrik: bertscore_f1
+Perbandingan: E5 vs HYBRID_RRF_BGE
+Jumlah pasangan: 300
+Selisih rata-rata: -0.001108
+p-value: 0.82127744
+p-value Holm: 0.82127744
+Keputusan: TIDAK SIGNIFIKAN
+
+===== VALIDASI =====
+Total perbandingan: 24
+Output: /home/nandini/skripsi_kedua/outputs/evaluation/exp19_generation_statistics.csv
+STATUS: SELESAI

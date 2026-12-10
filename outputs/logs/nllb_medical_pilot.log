@@ -1,0 +1,31 @@
+===== EXP-02: NLLB MEDICAL PILOT =====
+
+===== TEST 1 =====
+Kategori: MEDICAL_TERM
+Inggris: Glaucoma is an eye disease that can damage the optic nerve.
+Indonesia: DrDeramus adalah penyakit mata yang dapat merusak saraf optik.
+
+===== TEST 2 =====
+Kategori: DISEASE
+Inggris: Diabetes is a chronic disease that causes high blood sugar.
+Indonesia: Diabetes adalah penyakit kronis yang menyebabkan gula darah tinggi.
+
+===== TEST 3 =====
+Kategori: MEDICATION
+Inggris: Metformin is commonly used to treat type 2 diabetes.
+Indonesia: Metformin biasanya digunakan untuk mengobati diabetes tipe 2.
+
+===== TEST 4 =====
+Kategori: NUMBER
+Inggris: The patient should take 500 mg of medication twice daily.
+Indonesia: Pasien harus mengonsumsi 500 mg obat dua kali sehari.
+
+===== TEST 5 =====
+Kategori: NEGATION
+Inggris: Antibiotics do not work against viral infections.
+Indonesia: Antibiotik tidak bekerja terhadap infeksi virus.
+
+===== RINGKASAN =====
+Total pengujian: 5
+Output: /home/nandini/skripsi_kedua/outputs/evaluation/nllb_medical_pilot.json
+Status: MENUNGGU VALIDASI KUALITAS

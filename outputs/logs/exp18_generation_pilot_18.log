@@ -1,0 +1,54 @@
+===== EXP-18: EVALUASI GENERATIF QWEN =====
+GPU tersedia: True
+GPU: NVIDIA GeForce RTX 2060
+
+===== DATA =====
+Total checkpoint: 1800
+Jumlah dievaluasi: 18
+Status: {'COMPLETED': 18}
+Bahasa: {'en': 9, 'id': 9}
+Skenario: {'BM25': 6, 'E5': 6, 'HYBRID_RRF_BGE': 6}
+
+Menghitung ROUGE-L...
+
+Menghitung BERTScore...
+Model: bert-base-multilingual-cased
+Device: cuda
+
+Evaluasi EN: 9 jawaban
+calculating scores...
+computing bert embedding.
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:00,  3.42it/s]100%|██████████| 3/3 [00:00<00:00,  8.76it/s]
+computing greedy matching.
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 45.23it/s]
+done in 0.43 seconds, 20.93 sentences/sec
+
+Evaluasi ID: 9 jawaban
+calculating scores...
+computing bert embedding.
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 45.41it/s]
+computing greedy matching.
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 918.46it/s]
+done in 0.07 seconds, 129.16 sentences/sec
+
+===== RINGKASAN HASIL =====
+                        rouge_l_f1               bertscore_f1              
+                              mean     std count         mean     std count
+language scenario                                                          
+en       BM25               0.3238  0.1790     3       0.7933  0.0610     3
+         E5                 0.3840  0.0990     3       0.8174  0.0355     3
+         HYBRID_RRF_BGE     0.4250  0.1574     3       0.8371  0.0515     3
+id       BM25               0.3298  0.1060     3       0.7718  0.0156     3
+         E5                 0.3601  0.0965     3       0.7856  0.0331     3
+         HYBRID_RRF_BGE     0.4007  0.1383     3       0.7540  0.0231     3
+
+===== VALIDASI =====
+Total record: 18
+Job unik: 18
+Skor kosong: {'rouge_l_f1': 0, 'bertscore_f1': 0}
+
+===== OUTPUT =====
+Metrik: /home/nandini/skripsi_kedua/outputs/evaluation/exp18_generation_metrics_pilot_18.csv
+Ringkasan: /home/nandini/skripsi_kedua/outputs/evaluation/exp18_generation_summary_pilot_18.csv
+
+STATUS: SELESAI

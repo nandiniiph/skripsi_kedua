@@ -1,0 +1,142 @@
+===========================================================================
+EXP-20B: AUDIT QA0298
+===========================================================================
+
+===========================================================================
+BAHASA: EN
+===========================================================================
+
+PERTANYAAN:
+What are the treatments for Mitochondrial Myopathy ?
+
+REFERENSI:
+Although there is no specific treatment for any of the mitochondrial myopathies, physical therapy may extend the range of movement of muscles and improve dexterity. Vitamin therapies such as riboflavin, coenzyme Q, and carnitine (a specialized amino acid) may provide subjective improvement in fatigue and energy levels in some patients.
+
+---------------------------------------------------------------------------
+METODE: E5
+---------------------------------------------------------------------------
+STATUS: COMPLETED
+EOS: True
+OUTPUT TOKENS: 115
+ROUGE-L: 0.2074
+BERTScore: 0.7635
+
+JAWABAN QWEN:
+The treatments for mitochondrial myopathies can vary widely depending on the specific disorder and its underlying cause. In many cases, supportive and symptomatic treatments may be sufficient, including:
+
+- Physical therapy to maintain muscle function and flexibility.
+- Nutritional supplements like riboflavin, coenzyme Q, and carnitine to potentially alleviate fatigue and energy issues.
+- Medications to manage associated conditions such as seizures or heart problems.
+- Surgery if there's an anatomical issue affecting muscle strength or mobility.
+- Supportive care to address complications like respiratory distress or cognitive decline.
+
+EVIDENCE IDS:
+['MEDQ009515_C0001', 'MEDQ009514_C0001', 'MEDQ009425_C0001']
+
+EVIDENCE TOP-3:
+
+Evidence 1:
+Although there is no specific treatment for any of the mitochondrial myopathies, physical therapy may extend the range of movement of muscles and improve dexterity. Vitamin therapies such as riboflavin, coenzyme Q, and carnitine (a specialized amino acid) may provide subjective improvement in fatigue and energy levels in some patients.
+
+Evidence 2:
+Mitochondrial myopathies are a group of neuromuscular diseases caused by damage to the mitochondriasmall, energy-producing structures that serve as the cells' "power plants." Nerve cells in the brain and muscles require a great deal of energy, and thus appear to be particularly damaged when mitochondrial dysfunction occurs. Some of the more common mitochondrial myopathies include Kearns-Sayre syndrome, myoclonus epilepsy with ragged-red fibers, and mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes. The symptoms of mitochondrial myopathies include muscle weakness or exercise intolerance, heart failure or rhythm disturbances, dementia, movement disorders, stroke-like episodes, deafness, blindness, droopy eyelids, limited mobility of the eyes, vomiting, and seizures. The prognosis for these disorders ranges in severity from progressive weakness to death. Most mitochondrial myopathies occur before the
+
+Evidence 3:
+Treatments for the myopathies depend on the disease or condition and specific causes. Supportive and symptomatic treatment may be the only treatment available or necessary for some disorders. Treatment for other disorders may include drug therapy, such as immunosuppressives, physical therapy, bracing to support weakened muscles, and surgery.
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+---------------------------------------------------------------------------
+STATUS: COMPLETED
+EOS: True
+OUTPUT TOKENS: 52
+ROUGE-L: 0.8636
+BERTScore: 0.9424
+
+JAWABAN QWEN:
+Physical therapy may extend the range of movement of muscles and improve dexterity. Vitamin therapies such as riboflavin, coenzyme Q, and carnitine (a specialized amino acid) may provide subjective improvement in fatigue and energy levels in some patients.
+
+EVIDENCE IDS:
+['MEDQ009515_C0001', 'MEDQ009514_C0001', 'MEDQ005040_C0001']
+
+EVIDENCE TOP-3:
+
+Evidence 1:
+Although there is no specific treatment for any of the mitochondrial myopathies, physical therapy may extend the range of movement of muscles and improve dexterity. Vitamin therapies such as riboflavin, coenzyme Q, and carnitine (a specialized amino acid) may provide subjective improvement in fatigue and energy levels in some patients.
+
+Evidence 2:
+Mitochondrial myopathies are a group of neuromuscular diseases caused by damage to the mitochondriasmall, energy-producing structures that serve as the cells' "power plants." Nerve cells in the brain and muscles require a great deal of energy, and thus appear to be particularly damaged when mitochondrial dysfunction occurs. Some of the more common mitochondrial myopathies include Kearns-Sayre syndrome, myoclonus epilepsy with ragged-red fibers, and mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes. The symptoms of mitochondrial myopathies include muscle weakness or exercise intolerance, heart failure or rhythm disturbances, dementia, movement disorders, stroke-like episodes, deafness, blindness, droopy eyelids, limited mobility of the eyes, vomiting, and seizures. The prognosis for these disorders ranges in severity from progressive weakness to death. Most mitochondrial myopathies occur before the
+
+Evidence 3:
+What are the signs and symptoms of Mitochondrial complex IV deficiency? There are currently 4 known forms of COX deficiency. The range and severity of signs and symptoms can vary widely from case to case. In one form, referred to as the benign infantile mitochondrial myopathy type, symptoms may be limited to the skeletal muscles. Episodes of lactic acidosis may occur and can cause life-threatening complications if left untreated. However, with appropriate treatment, individuals with this form of the condition may spontaneously recover within the first few years of life. In the second form of the disorder, referred to as the infantile mitochondrial myopathy type, the skeletal muscles as well as several other tissues (such as the heart, kidney, liver, brain, and/or connective tissue) are affected. Symptoms associated with this form typically begin within the first few weeks of life and may include muscle weakness; heart problems; kidney dysfunction; failure to thrive; difficulties sucking, swallowing,
+
+===========================================================================
+BAHASA: ID
+===========================================================================
+
+PERTANYAAN:
+Apa pengobatan untuk Myopathy Mitokondria ?
+
+REFERENSI:
+Meskipun tidak ada pengobatan khusus untuk salah satu miopati mitokondria, terapi fisik dapat memperluas kisaran gerakan otot dan meningkatkan ketangkasan. Terapi vitamin seperti riboflavin, koenzim Q, dan karnitin (asam amino khusus) dapat memberikan peningkatan subjektif dalam kelelahan dan tingkat energi pada beberapa pasien.
+
+---------------------------------------------------------------------------
+METODE: E5
+---------------------------------------------------------------------------
+STATUS: COMPLETED
+EOS: True
+OUTPUT TOKENS: 77
+ROUGE-L: 0.8684
+BERTScore: 0.9529
+
+JAWABAN QWEN:
+Terapi fisik dapat memperluas kisaran gerakan otot dan meningkatkan ketangkasan. Terapi vitamin seperti riboflavin, koenzim Q, dan karnitin (asam amino khusus) dapat memberikan peningkatan subjektif dalam kelelahan dan tingkat energi pada beberapa pasien.
+
+EVIDENCE IDS:
+['MEDQ009514_C0001', 'MEDQ009515_C0001', 'MEDQ008719_C0001']
+
+EVIDENCE TOP-3:
+
+Evidence 1:
+Mitochondrial myopathies adalah sekelompok penyakit neuromuskular yang disebabkan oleh kerusakan pada mitokondriasmall, struktur produksi energi yang berfungsi sebagai "power plants" sel. Sel saraf di otak dan otot membutuhkan banyak energi, dan dengan demikian tampaknya sangat rusak ketika terjadi disfungsi mitokondria. Beberapa miopati mitokondria yang lebih umum termasuk sindrom Kearns-Sayre, epilepsi mioklonus dengan serat merah retak, dan encephalomyopathy mitokondria dengan asam laktat dan episode stroke. Gejala-gejala dari mitokondria miopati termasuk kelemahan otot atau intoleransi olahraga, gagal jantung atau gangguan ritme, demensia, gangguan gerakan, episode seperti stroke, kepandaian, kebutaan, kelopak mata yang jatuh, keterbatasan mobilitas mata, muntah, dan kejang. Prognosis untuk gangguan ini berkisar pada tingkat keparahan dari kelemahan progresif hingga kematian.
+
+Evidence 2:
+Meskipun tidak ada pengobatan khusus untuk salah satu miopati mitokondria, terapi fisik dapat memperluas kisaran gerakan otot dan meningkatkan ketangkasan. Terapi vitamin seperti riboflavin, koenzim Q, dan karnitin (asam amino khusus) dapat memberikan peningkatan subjektif dalam kelelahan dan tingkat energi pada beberapa pasien.
+
+Evidence 3:
+Peluang untuk pengobatan tergantung pada subtipe khusus dari myasthenia kongenital. Sebagian besar perawatan mencoba untuk meningkatkan sinyal antara sel saraf dan otot. Obat-obatan ini termasuk pyridostigmine, fluoxetine, ephedrine, dan 3,4-diaminopyridine. Pengobatan untuk mengubah sistem kekebalan tubuh tidak digunakan untuk bentuk ini dari myasthenia. Tidak ada pengobatan untuk menyembuhkan kelainan genetik yang mendasari.
+
+---------------------------------------------------------------------------
+METODE: HYBRID_RRF_BGE
+---------------------------------------------------------------------------
+STATUS: COMPLETED
+EOS: True
+OUTPUT TOKENS: 105
+ROUGE-L: 0.1609
+BERTScore: 0.7148
+
+JAWABAN QWEN:
+Untuk Myopathy Mitokondria, pengobatan bisa melibatkan beberapa metode seperti:
+
+- Menggunakan vitamin dan suplemen untuk mengelola gejala.
+- Operasi untuk katarak jika gejalanya terjadi.
+- Implan cochlear untuk gangguan pendengaran.
+- Terapi fisik dan/atau pekerjaan untuk membantu meningkatkan mobilitas.
+- Alat bantu untuk membantu makan dan/atau pernapasan.
+
+EVIDENCE IDS:
+['MEDQ003944_C0001', 'MEDQ005473_C0001', 'MEDQ005213_C0001']
+
+EVIDENCE TOP-3:
+
+Evidence 1:
+Bagaimana gangguan genetik mitokondria dapat diobati? Pengobatan untuk gangguan genetik mitokondria bervariasi secara signifikan berdasarkan jenis kondisi tertentu dan tanda-tanda dan gejala yang ada pada setiap orang. Tujuan utama pengobatan adalah untuk meringankan gejala dan memperlambat perkembangan kondisi. Misalnya, berbagai vitamin dan suplemen lainnya telah digunakan untuk mengobati orang yang terkena kondisi mitokondria dengan tingkat keberhasilan yang berbeda. Contoh lain dari intervensi yang mungkin termasuk obat untuk mengobati diabetes mellitus, operasi untuk katarak, dan implan cochlear untuk gangguan pendengaran. Untuk informasi lebih umum tentang pengobatan gangguan genetik mitokondria, silakan kunjungi GeneReviews.
+
+Evidence 2:
+Kekurangan sintesis asam lipoat adalah kondisi langka yang mempengaruhi mitokondria. Mitokondria adalah struktur kecil yang ditemukan di hampir setiap sel tubuh. Mereka bertanggung jawab untuk menciptakan sebagian besar energi yang diperlukan untuk mempertahankan kehidupan dan mendukung pertumbuhan. Orang yang terkena kondisi ini umumnya mengalami asam laktat awal, encefalopati parah, kejang, pertumbuhan yang buruk, hipotonia, dan keterlambatan perkembangan. Hal ini disebabkan oleh perubahan (mutasi) dalam gen LIAS dan diwarisi dalam pola resesi otosomal. Pengobatan didasarkan pada tanda-tanda dan gejala yang ada pada setiap orang.
+
+Evidence 3:
+Myoopati sentronuklear mengacu pada sekelompok kondisi langka dan keturunan yang mempengaruhi otot. Ada tiga bentuk utama dari kondisi yang dibedakan oleh pola keturunan mereka: Myopathy Myotubular X-linked Autosomal Dominant Centronuklear Myopathy Autosomal Recessive Centronuklear Myopathy Penyebab kondisi dan tanda-tanda dan gejala terkait bervariasi menurut subtipe. Untuk informasi lebih lanjut, klik pada tautan minat di atas. Pengobatan didasarkan pada tanda-tanda dan gejala yang ada pada setiap orang dan dapat mencakup terapi fisik dan/atau pekerjaan dan alat bantu untuk membantu mobilitas, makan dan/atau pernapasan.
+
+===== STATUS =====
+AUDIT SELESAI

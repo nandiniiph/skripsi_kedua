@@ -1,0 +1,37 @@
+[
+  {
+    "category": "MEDICAL_TERM",
+    "text_en": "Glaucoma is an eye disease that can damage the optic nerve.",
+    "text_id": "DrDeramus adalah penyakit mata yang dapat merusak saraf optik.",
+    "model": "facebook/nllb-200-distilled-600M",
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "category": "DISEASE",
+    "text_en": "Diabetes is a chronic disease that causes high blood sugar.",
+    "text_id": "Diabetes adalah penyakit kronis yang menyebabkan gula darah tinggi.",
+    "model": "facebook/nllb-200-distilled-600M",
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "category": "MEDICATION",
+    "text_en": "Metformin is commonly used to treat type 2 diabetes.",
+    "text_id": "Metformin biasanya digunakan untuk mengobati diabetes tipe 2.",
+    "model": "facebook/nllb-200-distilled-600M",
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "category": "NUMBER",
+    "text_en": "The patient should take 500 mg of medication twice daily.",
+    "text_id": "Pasien harus mengonsumsi 500 mg obat dua kali sehari.",
+    "model": "facebook/nllb-200-distilled-600M",
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "category": "NEGATION",
+    "text_en": "Antibiotics do not work against viral infections.",
+    "text_id": "Antibiotik tidak bekerja terhadap infeksi virus.",
+    "model": "facebook/nllb-200-distilled-600M",
+    "review_status": "PENDING_REVIEW"
+  }
+]
